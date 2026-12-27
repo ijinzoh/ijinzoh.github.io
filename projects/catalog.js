@@ -1,6 +1,6 @@
 // 프로젝트별 파일은 이 순서와 무관하게 자기 ID의 데이터만 등록합니다.
 const P = Object.create(null);
-const ALL = ['docai','eaai','stepnav','mapi','tripick','speakup','simbly','aquadex','syne'];
+const ALL = ['docai','mapi','tripick','eaai','stepnav','aquadex','speakup','simbly','syne'];
 // 홈 슬라이드에 이 순서로 보여 줄 대표작입니다.
 const FEATURED = ['docai','mapi','tripick'];
 const PC={docai:['#DBF2F2','#1E2F2E'],eaai:['#DBE2F2','#1E232F'],tripick:['#E6F2DB','#262F1E'],jon:['#E0EAF5','#1D2734'],gsb:['#F3E3E6','#33242A'],
