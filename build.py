@@ -27,7 +27,7 @@ KO = dict(
     name='조이진',
     role='공공 서비스 기획 · 개발자',
     location='전주, 대한민국',
-    summary='전북특별자치도와 협력해 두 청년지원사업의 신청·심사 시스템 통합을 주도하고 OCR 엔진을 개발했습니다. 판독이 불확실하면 자동으로 판정하지 않고 담당자가 원본과 대조하도록 설계했습니다. 개인 개발로는 로컬 LLM의 출력을 코드로 검증하고 서버의 조회 성능과 메모리 사용을 개선했습니다.',
+    summary='전북특별자치도와 협력해 두 청년지원사업의 신청·심사 시스템 통합을 주도하고 OCR 엔진을 개발했습니다. 판독이 불확실하면 자동으로 판정하지 않고 담당자가 원본과 대조하도록 설계했습니다. 개인 프로젝트로 공공데이터를 비교·검색하는 서비스와 웹·API 장애를 점검하는 도구를 만들었습니다.',
     education=['전북대학교', '컴퓨터인공지능학부', '2024년 입학', '2028년 8월 졸업 예정'],
     sections=['연락처', '학력', '핵심 기술', '주요 프로젝트', '주요 수상', '프로젝트 링크', '기타 프로젝트'],
     planning='요구사항 정의 · UI/UX 설계\n사용자 흐름 설계',
@@ -40,6 +40,7 @@ KO = dict(
                 'PP-OCRv5로 신청 서류를 읽고 사업별 심사 기준과 연결했습니다. PDF 화면과 텍스트가 다르면 해당 값을 자동 채점에서 제외했습니다.',
                 '근거가 명확할 때만 부적합으로 분류했습니다. 판독이 불확실하면 심사를 보류하고 담당자가 신청서와 증빙 원본을 한 화면에서 대조하도록 했습니다.',
                 '보완 서류를 제출하면 변경된 파일만 다시 읽고, 서류 검증 결과와 재심사 결과를 한 트랜잭션에 저장했습니다.',
+                '개발사가 이어받을 수 있도록 API 명세, 서버 구성, 데이터 복구 절차와 검수표를 정리했습니다.',
             ]),
         "mapi": (
             'MAPI · 웹 및 API 모니터링', '개인 프로젝트 · 설계, 개발 및 로컬 운영', '2026',
@@ -47,7 +48,6 @@ KO = dict(
             'EAAI의 웹과 상태 API가 모두 HTTP 200을 반환했을 때 두 경로의 응답 시간을 따로 측정했습니다.', [
                 '웹과 API 경로 21개 중 15개를 자동 점검했습니다. 열흘간 기록한 경로별 실패 101건 중 맥 절전으로 끊긴 56건을 빼고, 나머지를 추정 원인으로 묶어 장애 17건으로 정리했습니다.',
                 '수동 요청과 예약 실행에 공통 호출 한도를 적용했습니다. PostgreSQL에 실행 권한과 만료 시각을 기록해 중복 실행을 막고 외부 API 호출 전에 잠금을 해제했습니다.',
-                'GitHub Actions에서 Testcontainers로 PostgreSQL 통합 테스트를 실행해 동시 실행, 호출 한도, 재시도 정책을 검증했습니다.',
             ]),
         "eaai": (
             'EAAI · 수출 후보국 분석', '개인 프로젝트 · 설계 및 개발', '2026',
@@ -95,7 +95,7 @@ EN = dict(
     name='Ijin Jo',
     role='Public Service Planner & Developer',
     location='Jeonju, South Korea',
-    summary='I built the OCR engine and led system integration for two youth programs run by the Jeonbuk provincial government. Uncertain readings go to staff instead of automatic scoring. On my own, I have built checks for local LLM output and reduced server query time and memory use.',
+    summary='I built the OCR engine and led system integration for two youth programs run by the Jeonbuk provincial government. Uncertain readings go to staff instead of automatic scoring. On my own, I have built services that compare and search public data, and a website and API monitor.',
     education=['Jeonbuk National University', 'B.S. in Computer Science and Artificial Intelligence', 'Enrolled in 2024', 'Expected Aug 2028'],
     sections=['Contact', 'Education', 'Core skills', 'Selected projects', 'Selected awards', 'Project links', 'Other projects'],
     planning='Requirements · User flows\nUI/UX design',
@@ -108,6 +108,7 @@ EN = dict(
                 'Built an OCR engine with PP-OCRv5 and mapped extracted fields to each program’s rules. Excluded values from automatic scoring when the PDF text layer differed from the rendered page.',
                 'Required clear evidence to mark an applicant ineligible. For uncertain readings, reviewers could compare the application and original documents side by side.',
                 'Reprocessed only the files applicants replaced and saved the document checks and revised decision in one database transaction.',
+                'Documented the API, server setup, data recovery steps and acceptance checklist for the vendor taking over the system.',
             ]),
         "mapi": (
             'MAPI · Website and API Monitoring', 'Solo project · Design, development and local deployment', '2026',
@@ -115,7 +116,6 @@ EN = dict(
             'Both EAAI endpoints returned HTTP 200. Timing them separately revealed an API delay that a page check alone would have missed.', [
                 'Automated checks for 15 of 21 endpoints. Of 101 failures logged in ten days, excluded 56 caused by Mac sleep and grouped the rest by likely cause into 17 incidents.',
                 'Shared a request quota across manual and scheduled checks. Used PostgreSQL leases to prevent duplicate runs and released database locks before calling external APIs.',
-                'Ran PostgreSQL integration tests with Testcontainers in GitHub Actions to verify concurrency controls, request limits and retries.',
             ]),
         "eaai": (
             'EAAI · Export Market Analysis', 'Solo project · Design and development', '2026',
@@ -142,7 +142,7 @@ EN = dict(
             'Cut route-list cache rebuilds from 311 to 31 ms',
             'Moved viewer counts into PostgreSQL. Median of 20 runs with 100,000 synthetic views.', [
                 'Preserved other travelers’ check-ins when a route is edited. Place changes and completion updates share one transaction.',
-                'Merged identical concurrent TourAPI requests into one call and cached the results for six hours.',
+                'Merged identical TourAPI requests and cached results for six hours.',
             ]),
     },
     awards=[
@@ -333,7 +333,7 @@ def render(lang, data, font_css):
     </section>
   </aside>
   <main>
-    {project('speakup')}{project('tripick')}{project('eaai')}{project('stepnav')}
+    {project('eaai')}{project('stepnav')}{project('speakup')}{project('tripick')}
   </main>
   <footer>2 / 2</footer>
 </div></body></html>"""

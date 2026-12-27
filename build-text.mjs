@@ -124,7 +124,7 @@ ${bio}
 
 ## 프로젝트
 
-대표 프로젝트부터 적었습니다.
+공공 서비스 프로젝트부터 적었습니다.
 
 ${ALL.map(id=>{const {p,facts}=card(id);return `### [${p.title}](${SITE}text/${id}.txt)\n\n${p.desc}\n\n${['구분: '+scope(p)+' · '+p.year,...facts,'저장소: '+repo(p),'화면: '+SITE+'#'+id].map(f=>'- '+f).join('\n')}`}).join('\n\n')}
 
