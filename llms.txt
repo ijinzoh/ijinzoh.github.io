@@ -9,7 +9,7 @@
 - 이름: 조이진 (Ijin Jo)
 - 직함: 공공 서비스 기획 · 개발자
 - 학력: 전북대학교 컴퓨터인공지능학부 재학 중 (2024년 입학 · 2028년 8월 졸업 예정)
-- 관심 분야: IT 서비스 기획 · 백엔드 개발 · AI 서비스 개발
+- 관심 분야: 공공 서비스 기획 · 백엔드 개발 · 공공데이터·AI 활용
 - 대표 프로젝트: [전북 청년정책 신청·심사 지원 시스템](https://zohijin-k.github.io/text/docai.txt), [MAPI](https://zohijin-k.github.io/text/mapi.txt), [TRIPICK](https://zohijin-k.github.io/text/tripick.txt)
 - 이력서: [국문 PDF](https://zohijin-k.github.io/files/cv-ko.pdf), [English PDF](https://zohijin-k.github.io/files/cv-en.pdf)
 - 연락처: se1106@jbnu.ac.kr, https://github.com/zohijin-k
@@ -24,7 +24,7 @@
 
 ## 프로젝트
 
-대표 프로젝트부터 적었습니다.
+공공 서비스 프로젝트부터 적었습니다.
 
 ### [전북 청년정책 신청·심사 지원 시스템](https://zohijin-k.github.io/text/docai.txt)
 
@@ -37,6 +37,30 @@
 - 기술: Python, FastAPI, ONNX Runtime, SQLite, React
 - 저장소: https://github.com/zohijin-k/26-2-capstone
 - 화면: https://zohijin-k.github.io/#docai
+
+### [EAAI](https://zohijin-k.github.io/text/eaai.txt)
+
+품목별 무역 통계와 업종별 위험지수로 중소기업의 수출 후보국을 비교하는 서비스.
+
+- 구분: 개인 프로젝트 · 2026
+- 역할: 1인 기획 · 디자인 · 개발 · AI 도구 활용
+- 핵심 구현: 품목별 무역 통계 · 국가별 점수 산출 · PDF 보고서
+- 수상: 산업통상부 공공데이터 활용 아이디어 공모전 우수상
+- 기술: FastAPI, React, TypeScript
+- 저장소: https://github.com/zohijin-k/EAAI
+- 화면: https://zohijin-k.github.io/#eaai
+
+### [StepNav](https://zohijin-k.github.io/text/stepnav.txt)
+
+공공 API 네 곳의 지원제도를 모아 거주지와 필요한 지원으로 찾고, 신청 준비를 이어갈 수 있는 서비스입니다.
+
+- 구분: 개인 프로젝트 · 2026
+- 역할: 1인 기획 · UX 설계 · 개발
+- 핵심 구현: 공공데이터 정규화 · 중복 판별 · 신청 경로 안내
+- 운영: 4개 출처 · 16,983건 공개
+- 기술: Python, Node.js, JavaScript, Playwright
+- 저장소: https://github.com/zohijin-k/StepNav
+- 화면: https://zohijin-k.github.io/#stepnav
 
 ### [MAPI](https://zohijin-k.github.io/text/mapi.txt)
 
@@ -61,18 +85,6 @@ GPS로 확인한 완주율과 별점으로 전주 여행 코스를 비교합니�
 - 기술: NestJS, PostgreSQL, React Native
 - 저장소: https://github.com/zohijin-k/tripick
 - 화면: https://zohijin-k.github.io/#tripick
-
-### [StepNav](https://zohijin-k.github.io/text/stepnav.txt)
-
-공공 API 네 곳의 지원제도를 모아 거주지와 필요한 지원으로 찾고, 신청 준비를 이어갈 수 있는 서비스입니다.
-
-- 구분: 개인 프로젝트 · 2026
-- 역할: 1인 기획 · UX 설계 · 개발
-- 핵심 구현: 공공데이터 정규화 · 중복 판별 · 신청 경로 안내
-- 운영: 4개 출처 · 16,983건 공개
-- 기술: Python, Node.js, JavaScript, Playwright
-- 저장소: https://github.com/zohijin-k/StepNav
-- 화면: https://zohijin-k.github.io/#stepnav
 
 ### [SpeakUp](https://zohijin-k.github.io/text/speakup.txt)
 
@@ -118,18 +130,6 @@ GPS로 확인한 완주율과 별점으로 전주 여행 코스를 비교합니�
 - 기술: Kotlin, Jetpack Compose, AAOS
 - 저장소: https://github.com/zohijin-k/SYNE
 - 화면: https://zohijin-k.github.io/#syne
-
-### [EAAI](https://zohijin-k.github.io/text/eaai.txt)
-
-품목별 무역 통계와 업종별 위험지수로 중소기업의 수출 후보국을 비교하는 서비스.
-
-- 구분: 개인 프로젝트 · 2026
-- 역할: 1인 기획 · 디자인 · 개발 · AI 도구 활용
-- 핵심 구현: 품목별 무역 통계 · 국가별 점수 산출 · PDF 보고서
-- 수상: 산업통상부 공공데이터 활용 아이디어 공모전 우수상
-- 기술: FastAPI, React, TypeScript
-- 저장소: https://github.com/zohijin-k/EAAI
-- 화면: https://zohijin-k.github.io/#eaai
 
 ## 수상
 
