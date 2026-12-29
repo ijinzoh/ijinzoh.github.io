@@ -9,8 +9,8 @@ from fontTools.varLib.instancer import instantiateVariableFont
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent
-SITE = "https://zohijin-k.github.io/"
-GITHUB = "https://github.com/zohijin-k"
+SITE = "https://ijinzoh.github.io/"
+GITHUB = "https://github.com/ijinzoh"
 EMAIL = "se1106@jbnu.ac.kr"
 
 # Website route, repository, stack. Keep the routes in sync with index.html.
@@ -303,8 +303,8 @@ def render(lang, data, font_css):
     <div><h1>{name}</h1><p class="role">{escape(data['role'])}</p></div>
     <div class="contact">
       <span>Email</span>{anchor('mailto:' + EMAIL, EMAIL)}
-      <span>GitHub</span>{anchor(GITHUB, 'github.com/zohijin-k')}
-      <span>Portfolio</span>{anchor(SITE, 'zohijin-k.github.io')}
+      <span>GitHub</span>{anchor(GITHUB, 'github.com/ijinzoh')}
+      <span>Portfolio</span>{anchor(SITE, 'ijinzoh.github.io')}
       <span>Location</span><div class="place">{escape(data['location'])}</div>
     </div>
   </header>

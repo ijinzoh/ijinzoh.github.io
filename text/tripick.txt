@@ -1,4 +1,4 @@
-조이진 포트폴리오 · https://zohijin-k.github.io/#tripick
+조이진 포트폴리오 · https://ijinzoh.github.io/#tripick
 
 Location · Travel · Team
 
@@ -15,7 +15,7 @@ Location · Travel · Team
 - **팀** Team Retour · 2026 관광데이터 활용 공모전 웹·앱 개발 부문
 - **운영** 원스토어 · 웹(Vercel) · 공개 베타 API(Render) · PostgreSQL(Neon)
 - **기술** React Native, Expo 54, React, TypeScript, NestJS, Prisma, PostgreSQL, TourAPI 4.0, 카카오맵
-- **링크** [원스토어](https://onesto.re/0001008195) [API 문서](https://tripick-api.onrender.com/api-docs) [GitHub](https://github.com/zohijin-k/tripick)
+- **링크** [원스토어](https://onesto.re/0001008195) [API 문서](https://tripick-api.onrender.com/api-docs) [GitHub](https://github.com/ijinzoh/tripick)
 
 ## 소개
 
@@ -45,7 +45,7 @@ GPS로 확인한 완주율과 별점으로 전주 여행 코스를 비교합니�
 - **앱·웹** 코스 탐색과 체크인 화면을 만들고, 여행 스타일에 맞춰 장소와 방문 순서를 정하는 기능을 개발했습니다.
 - **서버** 초기 구조와 TourAPI 연동을 만들었습니다. 출품 후에는 조회자 집계를 PostgreSQL로 옮기고 체크인 검증과 보안을 강화했습니다.
 
-구현 기록 [TourAPI 프록시](https://github.com/zohijin-k/Tripick/commit/b29f848186ca2d41aeecc4f848a957fed8265a34) [방문 기록 보존](https://github.com/zohijin-k/Tripick/commit/88a4f60b4fcdad044a40802588a1a7a2f757b52a) [PostgreSQL 집계](https://github.com/zohijin-k/Tripick/pull/5) [서버 보안·캐시](https://github.com/zohijin-k/Tripick/pull/3) [앱 체크인](https://github.com/zohijin-k/Tripick/commit/962c400b638a7731798503838c2dba29c72d5c4b) [위치 정보 최소화](https://github.com/zohijin-k/Tripick/commit/db5f2a5)
+구현 기록 [TourAPI 프록시](https://github.com/ijinzoh/Tripick/commit/b29f848186ca2d41aeecc4f848a957fed8265a34) [방문 기록 보존](https://github.com/ijinzoh/Tripick/commit/88a4f60b4fcdad044a40802588a1a7a2f757b52a) [PostgreSQL 집계](https://github.com/ijinzoh/Tripick/pull/5) [서버 보안·캐시](https://github.com/ijinzoh/Tripick/pull/3) [앱 체크인](https://github.com/ijinzoh/Tripick/commit/962c400b638a7731798503838c2dba29c72d5c4b) [위치 정보 최소화](https://github.com/ijinzoh/Tripick/commit/db5f2a5)
 
 ## 방문 비율에 따른 리뷰 가중치
 
@@ -56,7 +56,7 @@ GPS로 확인한 완주율과 별점으로 전주 여행 코스를 비교합니�
 
 전체 지점의 70% 이상을 방문하면 가중치 1을, 한 곳 이상 방문했지만 70%에 못 미치면 1/3을 줍니다. 두 사람 중 한 사람만 세 곳을 모두 걸었으므로 코스 완주율은 50%입니다.
 
-평점과 완주율을 함께 확인하는 [API 통합 테스트](https://github.com/zohijin-k/tripick/blob/b44959c88ea72a11f25bff49a3eecd442de01822/backend/test/api.test.mjs#L155-L169)
+평점과 완주율을 함께 확인하는 [API 통합 테스트](https://github.com/ijinzoh/tripick/blob/b44959c88ea72a11f25bff49a3eecd442de01822/backend/test/api.test.mjs#L155-L169)
 
 ## TRIPICK Score에 지역과 방문 기록을 반영한 방법
 
@@ -77,9 +77,9 @@ GPS로 확인한 완주율과 별점으로 전주 여행 코스를 비교합니�
 
 제작자와 체험 방문객, 실제 방문객이 함께 남긴 기록을 두 방식으로 전달해 결과 전체를 대조했습니다. GPS 수행자가 5명이어도 집계 대상 평점이 없으면 검증 코스에 포함되지 않습니다.
 
-목록과 상세의 [집계 결과를 대조하는 테스트](https://github.com/zohijin-k/Tripick/blob/ae69dd273f698eedf6a29f10996ee5997b69ffed/backend/test/course-scoring.test.mjs)
+목록과 상세의 [집계 결과를 대조하는 테스트](https://github.com/ijinzoh/Tripick/blob/ae69dd273f698eedf6a29f10996ee5997b69ffed/backend/test/course-scoring.test.mjs)
 
-서버에서 참여 점수와 가산점을 적용하는 [추천 점수 계산 코드](https://github.com/zohijin-k/tripick/blob/b44959c88ea72a11f25bff49a3eecd442de01822/backend/src/courses/courses.service.ts#L706-L749)
+서버에서 참여 점수와 가산점을 적용하는 [추천 점수 계산 코드](https://github.com/ijinzoh/tripick/blob/b44959c88ea72a11f25bff49a3eecd442de01822/backend/src/courses/courses.service.ts#L706-L749)
 
 ## 전주 밖에서도 코스를 체험할 수 있도록
 
@@ -110,7 +110,7 @@ GPS로 확인한 완주율과 별점으로 전주 여행 코스를 비교합니�
 - **동시 요청** 목록을 만드는 중에 같은 요청이 들어오면 진행 중인 계산을 함께 기다립니다.
 - **캐시 무효화** 리뷰나 체크인이 저장되면 캐시를 바로 비웁니다. 계산 도중에 데이터가 바뀌면 그 결과는 캐시에 남기지 않습니다. 서버 한 대를 기준으로 동작합니다.
 
-[집계 방식과 측정 도구](https://github.com/zohijin-k/Tripick/pull/5)를 바꾼 내용
+[집계 방식과 측정 도구](https://github.com/ijinzoh/Tripick/pull/5)를 바꾼 내용
 
 ## 전주 관광지에서 내 코스까지
 
@@ -138,7 +138,7 @@ NestJS 서버에서 TourAPI를 호출하고 인증 키를 관리합니다. 장�
 - **해결** 법정동 코드로 완산구와 덕진구의 관광지·문화시설을 각각 조회하고 콘텐츠 ID로 중복을 제거했습니다. 축제는 전북 전체에서 주소나 제목에 전주가 들어간 행사를 골랐습니다.
 - **검증** 장소 수는 바뀔 수 있어 개수 대신 두 구와 두 시설 유형을 모두 요청하는지 검사하는 회귀 테스트를 추가했습니다. 배포된 API에서 장소 125곳과 행사 1건(전주제야축제)을 확인했습니다.
 
-코스 수정 전후의 방문 기록을 비교하는 [통합 테스트](https://github.com/zohijin-k/tripick/blob/b44959c88ea72a11f25bff49a3eecd442de01822/backend/test/api.test.mjs#L89-L137)
+코스 수정 전후의 방문 기록을 비교하는 [통합 테스트](https://github.com/ijinzoh/tripick/blob/b44959c88ea72a11f25bff49a3eecd442de01822/backend/test/api.test.mjs#L89-L137)
 
 ## 검증 결과와 한계
 

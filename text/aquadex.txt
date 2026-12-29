@@ -1,4 +1,4 @@
-조이진 포트폴리오 · https://zohijin-k.github.io/#aquadex
+조이진 포트폴리오 · https://ijinzoh.github.io/#aquadex
 
 Web App · Personal
 
@@ -12,7 +12,7 @@ Web App · Personal
 - **운영** 연구자가 직접 채집한 표본으로 운영 중
 - **이용 방식** 편집은 허용된 계정 · 관람은 읽기 전용 공유 링크
 - **기술** HTML, CSS, JavaScript, three.js (WebGL 2), Web Worker, ONNX Runtime Web, Canvas API, Node.js 24, Supabase Auth, PostgreSQL, Supabase Storage, Vercel
-- **링크** [Aquadex](https://aquadex-three.vercel.app/?tank=freshwater#view=5b5a5a5935b192835495d29a45f1cb06) [Aquadex (sample)](https://aquadex-three.vercel.app/?preview=aquarium) [GitHub](https://github.com/zohijin-k/Aquadex)
+- **링크** [Aquadex](https://aquadex-three.vercel.app/?tank=freshwater#view=5b5a5a5935b192835495d29a45f1cb06) [Aquadex (sample)](https://aquadex-three.vercel.app/?preview=aquarium) [GitHub](https://github.com/ijinzoh/Aquadex)
 
 ## 소개
 
@@ -70,7 +70,7 @@ Web App · Personal
 | 표본 등록 직후 | 표본 ID와 내용 | 같은 사진과 정보로 재시도하면 기존 표본을 엽니다. 내용이 달라지면 변경을 반영할지 묻습니다. |
 | 변경을 확인한 뒤 | 표본 버전 | 다른 곳에서 먼저 수정한 경우 저장을 멈춰 먼저 반영된 내용을 보호합니다. |
 
-등록·수정 충돌과 사진 정리 과정을 검증한 [회귀 테스트](https://github.com/zohijin-k/Aquadex/blob/c5c9eac7c43c1ab877bd29bd7cb289ceddd71b5a/test/consistency.test.js)
+등록·수정 충돌과 사진 정리 과정을 검증한 [회귀 테스트](https://github.com/ijinzoh/Aquadex/blob/c5c9eac7c43c1ab877bd29bd7cb289ceddd71b5a/test/consistency.test.js)
 
 ## 공유 수조를 다시 열 때
 
@@ -101,7 +101,7 @@ Web App · Personal
 - [화면] 이름표를 누르면 표본 사진이 열립니다. — 풀게 사진: 국립해양생물자원관 MABIK CR00247539 (공공누리 제1유형)
 - [화면] 서식 환경별로 표본을 보고 국명이나 학명으로 찾습니다.
 
-맨 위 대표 화면은 실제 운영 수조입니다. 이 칸은 공개 예시 표본으로 찍은 기능 시연 화면이며, 표본 이미지는 국립해양생물자원관(MBRIS, 공공누리 제1유형), Wikimedia Commons(CC BY-SA 2.5, CC0), MNHN(CC BY 4.0), Wu 외 2019(CC BY)의 공개 사진을 변환한 것입니다. 자세한 출처는 [저장소 README](https://github.com/zohijin-k/Aquadex#%EC%98%88%EC%8B%9C-%ED%91%9C%EB%B3%B8-%EC%9D%B4%EB%AF%B8%EC%A7%80)를 참고하세요.
+맨 위 대표 화면은 실제 운영 수조입니다. 이 칸은 공개 예시 표본으로 찍은 기능 시연 화면이며, 표본 이미지는 국립해양생물자원관(MBRIS, 공공누리 제1유형), Wikimedia Commons(CC BY-SA 2.5, CC0), MNHN(CC BY 4.0), Wu 외 2019(CC BY)의 공개 사진을 변환한 것입니다. 자세한 출처는 [저장소 README](https://github.com/ijinzoh/Aquadex#%EC%98%88%EC%8B%9C-%ED%91%9C%EB%B3%B8-%EC%9D%B4%EB%AF%B8%EC%A7%80)를 참고하세요.
 
 ## 트러블슈팅
 
@@ -150,7 +150,7 @@ Web App · Personal
 - **배경 제거** Apple M2의 Chromium에서 같은 사진을 8번 처리한 중앙값입니다. 모델 다운로드는 제외했습니다. 교차 출처 격리를 적용해 최대 네 스레드를 사용했습니다.
 - **운영 확인** 공유 수조와 도감 복귀를 Chromium과 WebKit에서 확인했습니다. 3D 수조는 2026년 12월 16일 iPhone에서도 열어 보았습니다.
 
-저장 복구·3D 수조·브라우저 검증 기록은 [GitHub Actions](https://github.com/zohijin-k/Aquadex/actions/runs/50767966864)에서 확인할 수 있습니다.
+저장 복구·3D 수조·브라우저 검증 기록은 [GitHub Actions](https://github.com/ijinzoh/Aquadex/actions/runs/50767966864)에서 확인할 수 있습니다.
 
 ## 운영 범위와 한계
 

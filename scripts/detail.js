@@ -406,7 +406,7 @@ function detailHTML(k){
     if(s.gallery) h+=GAL(s.gallery);
     if(s.gallery2) h+=blk('',GAL(s.gallery2));
     if(s.quote) h+=`<blockquote class="cs-quote">${esc(s.quote)}</blockquote>`;
-    if(s.commits) h+=`<p class="cs-note">수정 커밋 · ${s.commits.map(([app,sha])=>`<a href="https://github.com/zohijin-k/26-2-capstone/commit/${sha}" target="_blank" rel="noopener noreferrer">${esc(app)} ${sha.slice(0,7)}</a>`).join(' · ')}</p>`;
+    if(s.commits) h+=`<p class="cs-note">수정 커밋 · ${s.commits.map(([app,sha])=>`<a href="https://github.com/ijinzoh/26-2-capstone/commit/${sha}" target="_blank" rel="noopener noreferrer">${esc(app)} ${sha.slice(0,7)}</a>`).join(' · ')}</p>`;
     if(s.workLinks) h+=`<p class="cs-note work-links">구현 기록 ${s.workLinks.map(([label,url])=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`).join('')}</p>`;
     if(s.srcNote){const n=s.srcNote;h+=`<p class="cs-note">${esc(n.t).replace(esc(n.link),`<a href="${n.url}" target="_blank" rel="noopener noreferrer">${esc(n.link)}</a>`)}</p>`;}
     return h};

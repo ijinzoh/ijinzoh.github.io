@@ -1,4 +1,4 @@
-조이진 포트폴리오 · https://zohijin-k.github.io/#mapi
+조이진 포트폴리오 · https://ijinzoh.github.io/#mapi
 
 Java Backend · Monitoring · Personal
 
@@ -15,7 +15,7 @@ EAAI 웹페이지는 369 ms 만에 열렸지만 상태 API는 3,117 ms가 걸렸
 - **실행 환경** Docker Compose · macOS 메뉴 앱
 - **관측 범위** 웹·API 21개 경로 중 자동 15개, 수동 6개 (2026. 12. 26. 기준)
 - **기술** Java 21, Spring Boot, PostgreSQL 17, JDBC, JPA, Flyway, React, TypeScript, Swift, AppKit, JUnit, Testcontainers, Docker Compose
-- **링크** [GitHub](https://github.com/zohijin-k/MAPI) [설치 · 실습](https://github.com/zohijin-k/MAPI/blob/main/QUICKSTART.md) [v2.3.0 릴리스](https://github.com/zohijin-k/MAPI/releases/tag/v2.3.0) [MIT 라이선스](https://github.com/zohijin-k/MAPI/blob/v2.3.0/LICENSE)
+- **링크** [GitHub](https://github.com/ijinzoh/MAPI) [설치 · 실습](https://github.com/ijinzoh/MAPI/blob/main/QUICKSTART.md) [v2.3.0 릴리스](https://github.com/ijinzoh/MAPI/releases/tag/v2.3.0) [MIT 라이선스](https://github.com/ijinzoh/MAPI/blob/v2.3.0/LICENSE)
 
 ## 소개
 
@@ -98,7 +98,7 @@ EAAI 웹페이지는 369 ms 만에 열렸지만 상태 API는 3,117 ms가 걸렸
 - [화면] ② 재점검 선택 · 기관 점검기에 연결된 경로 중 한 곳만 확인하거나 실패한 세 곳을 함께 확인합니다. — 정부24의 상태 검사 실패와 기관 세 곳의 갱신 선택 화면
 - [화면] ③ 결과 확인 · 정부24는 정상 응답을 받았고, 복지로 중앙은 호출 한도에 걸렸습니다. 복지로 지역은 최신 기록이 바뀌어 요청을 멈췄습니다. — 정상 응답과 호출 제한, 최신 기록 변경을 구분한 기관별 재점검 결과
 
-기관 사례는 별도 점검기를 연결한 상황을 모의 데이터로 재현했습니다. [API 키 없이 실습하는 방법](https://github.com/zohijin-k/MAPI/blob/main/QUICKSTART.md#신호등과-재점검-실습)을 GitHub에 정리했습니다.
+기관 사례는 별도 점검기를 연결한 상황을 모의 데이터로 재현했습니다. [API 키 없이 실습하는 방법](https://github.com/ijinzoh/MAPI/blob/main/QUICKSTART.md#신호등과-재점검-실습)을 GitHub에 정리했습니다.
 
 ## 잠시 끊긴 연결과 장애를 구분해 알리기
 
@@ -152,7 +152,7 @@ Harbor · 웹 응답 복구 174 ms · 최초 감지 후 15분
 - [화면] ① 설정 문제 · 다시 눌러도 결과가 같으므로 재점검 버튼을 숨기고 확인할 파일과 키를 안내합니다. — 점검기가 설정 파일이나 API 키를 찾지 못했다고 안내하는 화면
 - [화면] ② 기관 장애 · 키나 설정 문제가 아니라고 알리고, 시간을 두고 한 번만 확인하도록 안내합니다. — 기관 서버가 오류를 반환해 직접 조치할 항목이 없다고 안내하는 화면
 
-두 화면은 모의 데이터로 재현했습니다. 변경 내용은 [GitHub PR](https://github.com/zohijin-k/MAPI/pull/16)에서 확인할 수 있습니다.
+두 화면은 모의 데이터로 재현했습니다. 변경 내용은 [GitHub PR](https://github.com/ijinzoh/MAPI/pull/16)에서 확인할 수 있습니다.
 
 ## 경로별 실패 101건을 장애 17건으로 정리
 
@@ -244,7 +244,7 @@ Swift로 만든 메뉴 앱은 30초마다, 그리고 맥이 잠에서 깬 직후
 - **해결** 시도당 제한 시간을 기본 3초, 본문을 64 KiB로 제한했습니다. 끊긴 본문은 부분 수신으로 기록하고 구조 비교에서 뺐습니다.
 - **검증** 본문을 늦게 보내거나 끝내지 않는 모의 서버로 요청 종료와 부분 수신 판정을 확인했습니다.
 
-맥 절전 사례의 변경 내용은 [v2.3.0 릴리스](https://github.com/zohijin-k/MAPI/releases/tag/v2.3.0)에서 확인할 수 있습니다.
+맥 절전 사례의 변경 내용은 [v2.3.0 릴리스](https://github.com/ijinzoh/MAPI/releases/tag/v2.3.0)에서 확인할 수 있습니다.
 
 ## 검증 결과
 
@@ -270,7 +270,7 @@ Swift로 만든 메뉴 앱은 30초마다, 그리고 맥이 잠에서 깬 직후
 - **백업과 복원** DB를 하루 한 번 자동으로 백업하고 최근 30개를 남깁니다. 백업을 별도 DB에 복원해 프로젝트, 경로, 기록 수를 대조했습니다.
 - **업데이트와 되돌리기** v2.1.0과 v2.2.0 설치본을 v2.3.0으로 올려 기존 점검 기록이 유지되는지 확인했습니다. v2.2.0은 백업한 DB로 되돌리는 과정까지 확인했습니다.
 
-서버, 브라우저, macOS 메뉴 앱 검사 결과를 [GitHub Actions](https://github.com/zohijin-k/MAPI/actions/runs/51939414304)에서 확인할 수 있습니다.
+서버, 브라우저, macOS 메뉴 앱 검사 결과를 [GitHub Actions](https://github.com/ijinzoh/MAPI/actions/runs/51939414304)에서 확인할 수 있습니다.
 
 ## 운영 범위와 한계
 

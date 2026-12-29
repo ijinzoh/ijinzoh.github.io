@@ -4,7 +4,7 @@
 import {readFileSync,writeFileSync,mkdirSync,readdirSync,rmSync,existsSync} from 'node:fs';
 import vm from 'node:vm';
 
-const SITE='https://zohijin-k.github.io/';
+const SITE='https://ijinzoh.github.io/';
 const page=readFileSync('index.html','utf8');
 
 // 상세 화면의 HTML을 만드는 함수를 그대로 사용합니다. list.js에서는 필터 버튼을 연결하기 전까지만 읽습니다.
@@ -99,7 +99,7 @@ const awards=[...block(/<ol class="profile-awards">[\s\S]*?<\/ol>/).matchAll(/<l
 });
 if(!school||!major||!interests||!skills.length||!awards.length||awards.some(a=>!a.prize||!a.contest||!a.work))throw new Error('프로필 항목이 비어 있습니다.');
 const title=pick(page,/<title>조이진 포트폴리오 · ([\s\S]*?)<\/title>/);
-const EMAIL='se1106@jbnu.ac.kr',GITHUB='https://github.com/zohijin-k';
+const EMAIL='se1106@jbnu.ac.kr',GITHUB='https://github.com/ijinzoh';
 const scope=p=>p.scope==='Team'?'팀 프로젝트':'개인 프로젝트';
 const repo=p=>p.links.find(([label])=>label==='GitHub')[1];
 files['llms.txt']=`# 조이진 포트폴리오

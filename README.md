@@ -1,14 +1,14 @@
-# zohijin-k.github.io
+# ijinzoh.github.io
 
-[조이진의 포트폴리오](https://zohijin-k.github.io/) · [국문 CV](files/cv-ko.pdf) · [English CV](files/cv-en.pdf)
+[조이진의 포트폴리오](https://ijinzoh.github.io/) · [국문 CV](files/cv-ko.pdf) · [English CV](files/cv-en.pdf)
 
 ## 대표 프로젝트
 
 | 사례 | 구현과 검증 |
 | --- | --- |
-| [전북 청년정책 신청·심사](https://zohijin-k.github.io/#docai) | [판독이 불확실한 값의 처리와 독립 합성 평가](https://github.com/zohijin-k/26-2-capstone/blob/main/handoff/28-document-cause-quality-and-independent-evaluation.md) |
-| [MAPI](https://zohijin-k.github.io/#mapi) | [수동·예약 점검의 중복 요청 제어](https://github.com/zohijin-k/MAPI/pull/3) |
-| [EAAI](https://zohijin-k.github.io/#eaai) | [품목명과 입력 업종이 충돌하는 사례](https://github.com/zohijin-k/EAAI/pull/11) |
+| [전북 청년정책 신청·심사](https://ijinzoh.github.io/#docai) | [판독이 불확실한 값의 처리와 독립 합성 평가](https://github.com/ijinzoh/26-2-capstone/blob/main/handoff/28-document-cause-quality-and-independent-evaluation.md) |
+| [MAPI](https://ijinzoh.github.io/#mapi) | [수동·예약 점검의 중복 요청 제어](https://github.com/ijinzoh/MAPI/pull/3) |
+| [EAAI](https://ijinzoh.github.io/#eaai) | [품목명과 입력 업종이 충돌하는 사례](https://github.com/ijinzoh/EAAI/pull/11) |
 
 ## 로컬 실행과 폴더 구성
 

@@ -21,7 +21,7 @@ for(const lang of ['ko','en']){
   assert(pdf.equals(readFileSync('files/'+file)),file+' link aliases differ');
   assert(pdf.includes('https://onesto.re/0001008195'),file+' missing TRIPICK store link');
   assert(!pdf.includes('tripick-retour.vercel.app'),file+' still links to the TRIPICK web demo');
-  for(const id of ids) assert(pdf.includes('https://zohijin-k.github.io/#'+id),file+' missing link to '+id);
+  for(const id of ids) assert(pdf.includes('https://ijinzoh.github.io/#'+id),file+' missing link to '+id);
 }
 const cv=readFileSync('build.py','utf8');
 for(const id of ids){
@@ -29,9 +29,9 @@ for(const id of ids){
   const p=projects[id];
   const github=p.links.filter(([label])=>label==='GitHub');
   assert.equal(github.length,1,id+' needs a repository link');
-  assert.match(github[0][1],/^https:\/\/github\.com\/zohijin-k\/[\w.-]+$/);
+  assert.match(github[0][1],/^https:\/\/github\.com\/ijinzoh\/[\w.-]+$/);
   const repo=cv.match(new RegExp('"'+id+'": \\(\\s*"([^"]+)"'))?.[1];
-  if(repo)assert.equal(github[0][1].toLowerCase(),'https://github.com/zohijin-k/'+repo.toLowerCase());
+  if(repo)assert.equal(github[0][1].toLowerCase(),'https://github.com/ijinzoh/'+repo.toLowerCase());
   for(const [,path] of JSON.stringify(p).matchAll(/"(img\/[^"]+)"/g)){
     assert(existsSync(path),id+' missing '+path);
   }
