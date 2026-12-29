@@ -4,7 +4,7 @@ P.stepnav = {cat:'personal',color:'c-mint',kind:'Public Data · Web App',year:'2
  cover:{whole:{url:'StepNav · 전국 복지',img:'img/stepnav-national.webp',keepHero:true},type:'browser',top:true,url:'StepNav',img:'img/stepnav-national.webp',hero:'img/stepnav-guide.webp',heroAlt:'전주시 면접 정장 대여의 대상과 제출 서류를 경유지로 표시한 화면',full:'img/stepnav-guide.webp',alt:'전국 복지정책 16,983건을 여섯 분야로 나눈 StepNav 지도',caption:'전주시 면접 정장 대여 정책을 선택한 화면입니다. 지원 대상과 제출 서류를 두 경유지로 표시하고, 신청 기간과 방법은 전주시에 확인하도록 안내합니다.'},
  lede:'전북도청에서 청년정책 가이드북을 내비게이션처럼 만들 수 있느냐는 질문을 받았습니다. 전주에서 면접을 앞둔 청년이 사업명을 몰라도 정장을 빌릴 곳을 찾고, 필요한 서류와 신청 방법까지 확인할 수 있도록 StepNav를 만들었습니다.',
  meta:[['역할','1인 기획 · 데이터 수집과 정제 · 검색 및 지도 개발 · 배포'],['공개 범위','전국 복지 16,983건 중 전국 청년 2,961건, 그중 전북 140건 (2026. 12. 21. 수집 기준)'],['기술','Python, Node.js, JavaScript, SVG, Playwright, GitHub Actions, Vercel Functions·Blob']],
- links:[['StepNav','https://stepnav-public-sources.vercel.app/'],['GitHub','https://github.com/zohijin-k/StepNav']],
+ links:[['StepNav','https://stepnav-public-sources.vercel.app/'],['GitHub','https://github.com/ijinzoh/StepNav']],
  summary:[
   ['생활 속 표현으로 검색','‘면접옷’으로 검색해도 ‘면접 정장’이 들어간 공고를 찾습니다. 시·군을 고르면 도 공통 정책도 함께 보여 줍니다.'],
   ['중복 공고 통합','원문 17,491건에서 중복 508쌍을 묶어 16,983건을 공개했습니다. 사업명과 소관 기관이 같고 지역이 충돌하지 않을 때만 묶고, 두 원문의 링크를 모두 남겼습니다.'],
@@ -25,5 +25,5 @@ P.stepnav = {cat:'personal',color:'c-mint',kind:'Public Data · Web App',year:'2
   {l:'Troubleshooting',h:'배포 과정에서 발견한 두 가지 오류',trouble:[
    {t:'새로고침 직후 펼친 카드가 닫히는 문제',prob:'저장한 경로를 열면 잠시 뒤 카드가 닫혔습니다.',cause:'기기에서 읽은 저장 카드를 먼저 그린 뒤 최신 자료가 도착하면 카드 전체를 교체했습니다.',fix:'카드와 제목 요소를 유지하고 바뀐 내용만 갱신해 열린 상태와 키보드 초점을 보존했습니다.',verify:'Playwright로 데이터 응답을 보류하고 카드를 먼저 연 뒤, 응답을 재개해도 상세 내용이 보이는지 확인했습니다.'},
    {t:'작은 화면에서 지도 한 칸이 사라지는 문제',prob:'GitHub Actions의 Linux Chromium 320px 화면에서 전북 지도 버튼이 다섯 개 중 네 개만 보였습니다.',cause:'글꼴에 따라 ‘교육·직업훈련’이 넓어지면서 옆 칸과 겹쳤고, 충돌 처리 코드가 버튼을 숨겼습니다.',fix:'아래 세 칸의 폭을 30%, 40%, 30%로 배정하고 글자가 칸보다 길 때만 가로 폭을 조정했습니다. 글자 폭이 바뀌면 다시 배치합니다.',verify:'글자 간격을 강제로 넓힌 상태에서도 다섯 분야가 모두 보이고 서로 겹치지 않는지 검사했습니다.'}]},
-  {l:'Validation',h:'검증 범위와 남은 과제',srcNote:{t:'신청 기록 복원 테스트',link:'신청 기록 복원 테스트',url:'https://github.com/zohijin-k/StepNav/blob/c5e312278db978a25de1bb094151bb3b42a6f3e8/tests/public-search-profile.mjs'},p:['검색 조건과 신청 기록 복원을 화면 코드에서 분리했습니다. 중복 기록과 미래 제출일을 걸러내고, 지역 정보가 불분명하면 임의로 채우지 않도록 검사합니다. 2026년 12월 23일 로컬에서 Node.js 검사 172건과 Chromium 검사 43건이 통과했습니다. 구현과 검증에 AI 코딩 도구를 활용했습니다.','공개본은 검토를 거쳐 갱신합니다. 자료에 연령이나 지역이 맞더라도 실제 자격과 접수 여부는 담당 기관에서 확인해야 합니다. 이용자의 신청 성공률은 아직 측정하지 않았습니다.']}
+  {l:'Validation',h:'검증 범위와 남은 과제',srcNote:{t:'신청 기록 복원 테스트',link:'신청 기록 복원 테스트',url:'https://github.com/ijinzoh/StepNav/blob/c5e312278db978a25de1bb094151bb3b42a6f3e8/tests/public-search-profile.mjs'},p:['검색 조건과 신청 기록 복원을 화면 코드에서 분리했습니다. 중복 기록과 미래 제출일을 걸러내고, 지역 정보가 불분명하면 임의로 채우지 않도록 검사합니다. 2026년 12월 23일 로컬에서 Node.js 검사 172건과 Chromium 검사 43건이 통과했습니다. 구현과 검증에 AI 코딩 도구를 활용했습니다.','공개본은 검토를 거쳐 갱신합니다. 자료에 연령이나 지역이 맞더라도 실제 자격과 접수 여부는 담당 기관에서 확인해야 합니다. 이용자의 신청 성공률은 아직 측정하지 않았습니다.']}
  ]};

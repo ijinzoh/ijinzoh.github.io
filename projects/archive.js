@@ -7,7 +7,7 @@ jon:{cat:'team',color:'c-mint',kind:'Public Data · Career',year:'2026',scope:'T
  cover:{type:'browser',url:'j-on · 전북 청년 취업 내비게이션',img:'img/jon.webp',alt:'J:ON 메인 화면'},
  lede:'지원 가능한 공고 수, 지원을 막는 조건, 조건 하나를 충족했을 때 추가로 열리는 공고 수를 공공데이터로 계산합니다.',
  meta:[['역할','기획, 데이터 처리, 디자인, 개발, 제안서 작성 (팀원은 자료조사)'],['구분','제3회 호남권 SW창업 아이디어 경진대회'],['수상','장려상'],['기술','JavaScript, Python, KMeans 직접 구현, 국민연금 · 교육부 공공데이터']],
- links:[['GitHub','https://github.com/zohijin-k/J-ON']],
+ links:[['GitHub','https://github.com/ijinzoh/J-ON']],
  secs:[
   {l:'Problem',h:'문제',p:['전북의 실업률은 전국 최저 수준이지만 20대 인구 유출은 계속되고 있습니다. 기존 채용 서비스는 조건에 맞는 공고만 보여줄 뿐, 지원이 어려운 이유는 알려주지 않습니다.'],
    stats:[['1.5%','전북 실업률'],['5,439명','2025년 20대 순유출']]},
@@ -47,7 +47,7 @@ haenggan:{cat:'personal',color:'c-sage',kind:'Social Reading',year:'2026',scope:
  cover:{type:'browser',url:'행간 · space between lines',img:'img/haenggan-start.webp',alt:'행간 시작 화면: 새로 시작하기와 초대 코드 참여'},
  lede:'친구들과 같은 전자책을 읽으며, 각자 읽은 위치까지만 서로의 밑줄과 메모가 공개되는 서비스입니다.',
  meta:[['역할','1인 기획 · 디자인 · 개발'],['구분','개인 프로젝트'],['기술','Next.js, Supabase, epub.js']],
- links:[['GitHub','https://github.com/zohijin-k/haenggan']],
+ links:[['GitHub','https://github.com/ijinzoh/haenggan']],
  secs:[
   {l:'Problem',h:'문제',p:['책에 직접 메모하기를 꺼리는 독자가 많고, 기존 전자책의 공유 기능은 스포일러를 고려하지 않습니다.']},
   {l:'Solution',h:'해결 방식',list:['각자 가장 멀리 읽은 위치 이전의 메모만 표시해 스포일러 방지','참여자마다 고정 색상을 배정해 작성자 구분','6자리 초대 코드와 닉네임으로 참여']},

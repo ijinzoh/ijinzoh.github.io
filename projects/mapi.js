@@ -5,7 +5,7 @@ P.mapi = {cat:'personal',color:'c-lav',kind:'Java Backend · Monitoring',year:'2
    caption:'2026년 12월 26일 제 맥에서 실행한 화면입니다. 다크 모드가 기본이고, 라이트 모드나 시스템 설정으로 바꿀 수 있습니다. 웹 경로 6개 모두 목표인 500 ms 안에 응답했습니다. 맥이 잠들면서 끊긴 점검은 장애로 세지 않고 맨 위에 건수만 표시합니다.'},
  lede:'EAAI 웹페이지는 369 ms 만에 열렸지만 상태 API는 3,117 ms가 걸렸습니다. 둘 다 HTTP 200이었습니다. 웹과 API를 따로 점검하고, 경고가 뜨면 기다려도 되는지 직접 확인해야 하는지 보여 주도록 만들었습니다.',
  meta:[['역할','1인 기획 · 설계 · 개발. 관측 기준과 알림·복구 조건을 정하고 서버, 웹 화면, 맥 메뉴 앱을 만들었습니다.'],['AI 활용','코드 구현과 테스트, 기술 문서 작성에 AI 코딩 도구를 활용했습니다.'],['실행 환경','Docker Compose · macOS 메뉴 앱'],['관측 범위','웹·API 21개 경로 중 자동 15개, 수동 6개 (2026. 12. 26. 기준)'],['기술','Java 21, Spring Boot, PostgreSQL 17, JDBC, JPA, Flyway, React, TypeScript, Swift, AppKit, JUnit, Testcontainers, Docker Compose']],
- links:[['GitHub','https://github.com/zohijin-k/MAPI'],['설치 · 실습','https://github.com/zohijin-k/MAPI/blob/main/QUICKSTART.md'],['v2.3.0 릴리스','https://github.com/zohijin-k/MAPI/releases/tag/v2.3.0'],['MIT 라이선스','https://github.com/zohijin-k/MAPI/blob/v2.3.0/LICENSE']],
+ links:[['GitHub','https://github.com/ijinzoh/MAPI'],['설치 · 실습','https://github.com/ijinzoh/MAPI/blob/main/QUICKSTART.md'],['v2.3.0 릴리스','https://github.com/ijinzoh/MAPI/releases/tag/v2.3.0'],['MIT 라이선스','https://github.com/ijinzoh/MAPI/blob/v2.3.0/LICENSE']],
  summary:[
   ['지연과 오류 구분','HTTP 상태, 응답 시간, 본문을 따로 검사합니다. 웹·공개 데이터는 500 ms, 상태·JSON API는 1초를 넘으면 지연입니다.'],
   ['아침 브리핑','지난 24시간의 장애와 복구, 점검 공백을 첫 화면에 요약합니다.'],
@@ -34,7 +34,7 @@ P.mapi = {cat:'personal',color:'c-lav',kind:'Java Backend · Monitoring',year:'2
     ['img/mapi-signal-guide.webp','① 신호등 읽기 · 웹 응답은 620 ms로 목표를 120 ms 넘겼지만 HTTP와 본문 검사는 통과했습니다.','웹 접근 탭의 신호등 안내와 자동 재확인, 기관 장애, 맥 절전, 지연, 부분 수신별 조치'],
     ['img/mapi-source-check.webp','② 재점검 선택 · 기관 점검기에 연결된 경로 중 한 곳만 확인하거나 실패한 세 곳을 함께 확인합니다.','정부24의 상태 검사 실패와 기관 세 곳의 갱신 선택 화면'],
     ['img/mapi-source-results.webp','③ 결과 확인 · 정부24는 정상 응답을 받았고, 복지로 중앙은 호출 한도에 걸렸습니다. 복지로 지역은 최신 기록이 바뀌어 요청을 멈췄습니다.','정상 응답과 호출 제한, 최신 기록 변경을 구분한 기관별 재점검 결과']
-   ]},srcNote:{t:'기관 사례는 별도 점검기를 연결한 상황을 모의 데이터로 재현했습니다. API 키 없이 실습하는 방법을 GitHub에 정리했습니다.',link:'API 키 없이 실습하는 방법',url:'https://github.com/zohijin-k/MAPI/blob/main/QUICKSTART.md#신호등과-재점검-실습'}}]},
+   ]},srcNote:{t:'기관 사례는 별도 점검기를 연결한 상황을 모의 데이터로 재현했습니다. API 키 없이 실습하는 방법을 GitHub에 정리했습니다.',link:'API 키 없이 실습하는 방법',url:'https://github.com/ijinzoh/MAPI/blob/main/QUICKSTART.md#신호등과-재점검-실습'}}]},
   {l:'Alerts',h:'잠시 끊긴 연결과 장애를 구분해 알리기',p:['연결 오류와 시간 초과는 한 번 더 확인한 뒤, HTTP 503처럼 서버가 돌려준 오류는 바로 알립니다. 브라우저를 닫아도 맥 메뉴 앱이 알림을 보냅니다.'],
    alertFlow:{title:'첫 실패부터 복구 알림까지',note:'모의 예시이며 알림 문구는 앱과 같습니다. 15분은 점검 주기에 따라 달라집니다.',steps:[
     {h:'자동 점검 실패',p:'첫 시간 초과나 연결 오류는 알리지 않습니다.',lamp:'recheck',state:'시간 초과',text:'곧 다시 확인할 예정'},
@@ -49,7 +49,7 @@ P.mapi = {cat:'personal',color:'c-lav',kind:'Java Backend · Monitoring',year:'2
    gallery:{type:'wide2 focus-mid',items:[
     ['img/mapi-config-fault.webp','① 설정 문제 · 다시 눌러도 결과가 같으므로 재점검 버튼을 숨기고 확인할 파일과 키를 안내합니다.','점검기가 설정 파일이나 API 키를 찾지 못했다고 안내하는 화면'],
     ['img/mapi-agency-fault.webp','② 기관 장애 · 키나 설정 문제가 아니라고 알리고, 시간을 두고 한 번만 확인하도록 안내합니다.','기관 서버가 오류를 반환해 직접 조치할 항목이 없다고 안내하는 화면']
-   ]},srcNote:{t:'두 화면은 모의 데이터로 재현했습니다. 변경 내용은 GitHub PR에서 확인할 수 있습니다.',link:'GitHub PR',url:'https://github.com/zohijin-k/MAPI/pull/16'}},
+   ]},srcNote:{t:'두 화면은 모의 데이터로 재현했습니다. 변경 내용은 GitHub PR에서 확인할 수 있습니다.',link:'GitHub PR',url:'https://github.com/ijinzoh/MAPI/pull/16'}},
   {l:'Operation',h:'경로별 실패 101건을 장애 17건으로 정리',p:['2026년 12월 16일부터 26일까지 제 서비스와 공공 API를 자동으로 5,535회 점검했습니다. 경로마다 연속된 실패를 한 건으로 묶으니 101건이었습니다. 이 중 56건은 맥이 잠들면서 끊긴 점검이라 장애에서 뺐습니다. 남은 45건을 같은 원인끼리 묶으니 장애는 17건이었고, 12건은 대상 서비스가 아니라 제 점검 환경의 문제로 추정됐습니다.'],
    stats:[['101건','경로별 실패'],['56건','맥 절전으로 제외'],['17건','원인별로 묶은 장애']],
    tables:[{t:'추정 원인별 장애',tag:'2026. 12. 16.~12. 26. 21시 · 괄호 안은 묶기 전 경로별 실패 수',head:['추정 원인','장애','판단 기준'],rows:[
@@ -76,13 +76,13 @@ P.mapi = {cat:'personal',color:'c-lav',kind:'Java Backend · Monitoring',year:'2
    {label:'비교',src:'img/mapi-compare.webp',title:'두 요청 모두 HTTP 200이지만 온도 값이 숫자에서 문자열로 바뀌었습니다.'},
    {label:'모바일',group:[['img/mapi-mobile-overview.webp','응답이 느린 Harbor를 맨 앞에 보여 줍니다.'],['img/mapi-mobile-detail.webp','목표보다 120 ms 늦었지만 다음 자동 관측을 기다려도 된다고 안내합니다.'],['img/mapi-mobile-service.webp','웹과 상태 API의 자동 관측 주기를 따로 설정합니다.']],title:'휴대폰 크기에서도 상태를 확인하고 관측 주기를 바꿀 수 있습니다.'}
    ],note:'모두 모의 데이터로 재현한 화면입니다.'},
-  {l:'Troubleshooting',h:'트러블슈팅',srcNote:{t:'맥 절전 사례의 변경 내용은 v2.3.0 릴리스에서 확인할 수 있습니다.',link:'v2.3.0 릴리스',url:'https://github.com/zohijin-k/MAPI/releases/tag/v2.3.0'},trouble:[
+  {l:'Troubleshooting',h:'트러블슈팅',srcNote:{t:'맥 절전 사례의 변경 내용은 v2.3.0 릴리스에서 확인할 수 있습니다.',link:'v2.3.0 릴리스',url:'https://github.com/ijinzoh/MAPI/releases/tag/v2.3.0'},trouble:[
    {t:'맥이 깨어난 뒤에도 30분 동안 남은 빨간불',prob:'2026년 12월 24일 맥이 잠들 무렵 웹 두 곳의 점검이 실패했고, 다음 정기 점검까지 30분 동안 실패로 표시됐습니다.',cause:'한 번뿐인 재확인이 맥이 깨어난 직후 실행돼 또 실패했습니다. 절전을 구분하지 못해 원인도 대상 서버나 인터넷 문제로 추정했습니다.',fix:'재확인을 30초, 2분, 5분 간격으로 최대 세 번 하도록 바꿨습니다. 서버가 15초 이상 정지된 구간을 절전으로 기록하고, 그 전후에만 끊긴 점검은 장애와 알림에서 뺍니다. 맥이 깨어 있을 때도 실패하면 장애로 셉니다.',verify:'서버를 22초 정지해 비교하니 v2.2.0은 끊긴 점검 2건을 장애 2건으로 셌고, v2.3.0은 장애로 세지 않았습니다. 실제로 쓰는 맥에서도 12월 25일 오후부터 하루 동안 절전으로 끊긴 점검 11건이 모두 장애에서 빠졌습니다.'},
    {t:'맥이 잠깐씩만 깨어날 때 밀리는 점검',prob:'자는 맥은 약 15분마다 깨어나 절반은 55초 안에 다시 잠들었습니다. 그동안 점검을 평균 3.1건밖에 하지 못해 15분 주기 경로가 32~35분 간격으로 밀렸습니다.',cause:'점검이 한꺼번에 몰리지 않도록 15초에 한 건씩만 실행했습니다. 계속 켜져 있는 서버에는 맞지만 1분도 깨어 있지 않는 맥에는 너무 느렸습니다.',fix:'깨어난 뒤 1분 동안은 기한이 지난 점검을 한 번에 세 건까지 처리합니다. 같은 주소는 한 번만 요청하고, 하나라도 실패하면 네트워크가 돌아오지 않았을 수 있어 멈춥니다. 점검 주기와 하루 한도는 그대로입니다.',verify:'실제로 쓰는 맥에서 58번의 깨어남을 측정하니 한 번에 평균 7.3건을 점검했고, 15분 주기 경로의 평균 간격은 20~23분으로 줄었습니다.'},
    {t:'수동 요청과 예약 실행이 겹칠 때',prob:'같은 경로에 요청을 두 번 보내거나 한도를 넘길 수 있었습니다.',cause:'각 요청이 남은 한도를 따로 읽어 둘 다 실행할 수 있다고 판단했습니다.',fix:'한 트랜잭션에서 호출 횟수를 차감하고 한 요청에만 실행 권한을 줬습니다. DB 잠금은 외부 응답을 기다리기 전에 풉니다.',verify:'모의 서버에서 둘을 동시에 시작해 중복 전송과 503 재시도의 한도 차감을 확인했습니다.'},
    {t:'HTTP 200을 받은 뒤에도 끝나지 않는 요청',prob:'헤더를 받은 뒤 본문이 조금씩 계속 도착하면 요청이 오래 걸렸습니다.',cause:'읽기 시간 제한만으로는 전체 수신 시간을 제한할 수 없었습니다.',fix:'시도당 제한 시간을 기본 3초, 본문을 64 KiB로 제한했습니다. 끊긴 본문은 부분 수신으로 기록하고 구조 비교에서 뺐습니다.',verify:'본문을 늦게 보내거나 끝내지 않는 모의 서버로 요청 종료와 부분 수신 판정을 확인했습니다.'}
   ]},
-  {l:'Validation',h:'검증 결과',srcNote:{t:'서버, 브라우저, macOS 메뉴 앱 검사 결과를 GitHub Actions에서 확인할 수 있습니다.',link:'GitHub Actions',url:'https://github.com/zohijin-k/MAPI/actions/runs/51939414304'},p:['모의 서버와 임시 PostgreSQL로 장애를 재현하고, 받은 요청 수를 MAPI의 기록과 대조했습니다.'],
+  {l:'Validation',h:'검증 결과',srcNote:{t:'서버, 브라우저, macOS 메뉴 앱 검사 결과를 GitHub Actions에서 확인할 수 있습니다.',link:'GitHub Actions',url:'https://github.com/ijinzoh/MAPI/actions/runs/51939414304'},p:['모의 서버와 임시 PostgreSQL로 장애를 재현하고, 받은 요청 수를 MAPI의 기록과 대조했습니다.'],
    stats:[['247건','서버 테스트 통과'],['21개 항목','macOS 메뉴 앱 테스트 통과']],
    tables:[{t:'재현한 상황과 결과',tag:'로컬 Docker에서 측정한 값이며 운영 성능을 의미하지 않습니다.',head:['상황','결과','확인한 내용'],rows:[
     ['요청 직후 서버 강제 종료','수신 1회','결과를 미확인으로 남기고 장애나 복구로 세지 않음'],

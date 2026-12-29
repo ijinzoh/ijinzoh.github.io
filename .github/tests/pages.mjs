@@ -143,7 +143,7 @@ try{
         assert.equal(await links.count(),2);
         assert.equal(await links.first().getAttribute('href'),'https://stepnav-public-sources.vercel.app/');
         assert.match(await links.first().innerText(),/^StepNav\b/);
-        assert.equal(await links.last().getAttribute('href'),'https://github.com/zohijin-k/StepNav');
+        assert.equal(await links.last().getAttribute('href'),'https://github.com/ijinzoh/StepNav');
         const switches=detail.locator('.preview-theme');
         assert.equal(await switches.count(),2);
         const startsDark=colorScheme==='dark';

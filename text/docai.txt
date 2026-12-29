@@ -1,4 +1,4 @@
-조이진 포트폴리오 · https://zohijin-k.github.io/#docai
+조이진 포트폴리오 · https://ijinzoh.github.io/#docai
 
 OCR · Document AI · 업무 시스템 · Team
 
@@ -17,7 +17,7 @@ OCR · Document AI 기반 공공행정 업무 지원 플랫폼
 - **규모** 두배적금 · 취업지원패키지 · 허브센터 사업 관리 프로토타입 / 백엔드 2개 · 프런트엔드 3개
 - **검증 방식** 실서류 수기 채점 결과와 시스템 판정 대조 · 합성 서류 자동 검사
 - **시연 화면** 시연 서버에서 촬영한 화면입니다. 개인정보는 가리고 실서류 검증 결과는 집계치로만 공개합니다.
-- **링크** [GitHub](https://github.com/zohijin-k/26-2-capstone)
+- **링크** [GitHub](https://github.com/ijinzoh/26-2-capstone)
 
 ## 소개
 
@@ -164,7 +164,7 @@ FAIL 유지
 - **담당자** 신원 불일치와 이력 미확인을 구분해 확인
 - **후속 심사** 불확실성이 확정된 문제를 지우지 않음
 
-근거 코드: 커밋 [53157aa](https://github.com/zohijin-k/26-2-capstone/commit/53157aa0653b3cec973139010e3ec903157214cd) · rules/doc_check.py · test_address_history_certainty.py
+근거 코드: 커밋 [53157aa](https://github.com/ijinzoh/26-2-capstone/commit/53157aa0653b3cec973139010e3ec903157214cd) · rules/doc_check.py · test_address_history_certainty.py
 
 ### 서류 종류를 추가하는 방법
 
@@ -196,7 +196,7 @@ FAIL 유지
 
 엔진 단독 검증에는 YAML 규칙팩과 신청자용 결과 변환 함수를 씁니다. 서비스는 같은 추출기를 사용하되 사업별 규칙과 심사 기준 버전에 따라 판정합니다.
 
-근거 코드: 최초 엔진 커밋 [0d23cb3](https://github.com/zohijin-k/26-2-capstone/commit/0d23cb3c2247b671262b08f6a93dfe526fb63314)
+근거 코드: 최초 엔진 커밋 [0d23cb3](https://github.com/ijinzoh/26-2-capstone/commit/0d23cb3c2247b671262b08f6a93dfe526fb63314)
 
 ### 사용자별로 나눈 API 응답
 
@@ -363,7 +363,7 @@ FAIL 유지
 - **의미** 과거 점수와 결정은 유지하고 조회할 때만 “원본 재확인 필요”를 표시합니다.
 - **검증** 판독 신뢰도 경계값과 자격확인서만 불확실한 경우를 회귀 테스트로 확인했습니다. 과거 기록의 재확인 안내와 LLM 입력에서 미확인 값이 빠지는지도 검증했습니다.
 
-근거 코드: 커밋 [6ba557d](https://github.com/zohijin-k/26-2-capstone/commit/6ba557d7ae0b10a1e1e6f003786d1ff12b7d7113) · rules/ocr_trust.py · rules/facts.py · officer_summary.py · test_unverified_ocr_consumers.py
+근거 코드: 커밋 [6ba557d](https://github.com/ijinzoh/26-2-capstone/commit/6ba557d7ae0b10a1e1e6f003786d1ff12b7d7113) · rules/ocr_trust.py · rules/facts.py · officer_summary.py · test_unverified_ocr_consumers.py
 
 ### DB · 파일 정합성
 
@@ -435,7 +435,7 @@ FAIL 유지
 - **해결** 표시 크기와 렌더링 해상도를 분리했습니다. 기기 픽셀 비율과 확대 배율에 맞춰 캔버스를 계산하고, 메모리 사용을 제한하려고 페이지당 1,600만 픽셀을 상한으로 뒀습니다.
 - **검증** 두 앱의 뷰어 테스트 12건이 모두 통과했습니다. 너비 맞춤, 회전, 125% 배율, 대용량 문서의 픽셀 제한을 확인했습니다.
 
-수정 커밋 · [두배적금 d073fe1](https://github.com/zohijin-k/26-2-capstone/commit/d073fe17be78a9b013a5692f711eb8be0d42c6f2) · [취업지원패키지 ef3d08f](https://github.com/zohijin-k/26-2-capstone/commit/ef3d08f3647f190fa0c35d50fa199687a37d816f)
+수정 커밋 · [두배적금 d073fe1](https://github.com/ijinzoh/26-2-capstone/commit/d073fe17be78a9b013a5692f711eb8be0d42c6f2) · [취업지원패키지 ef3d08f](https://github.com/ijinzoh/26-2-capstone/commit/ef3d08f3647f190fa0c35d50fa199687a37d816f)
 
 ## 09 테스트 · 배포 · 기술 인수인계
 

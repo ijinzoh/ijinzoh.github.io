@@ -5,7 +5,7 @@ P.docai = {cat:'team',color:'c-lav',kind:'OCR · Document AI · 업무 시스템
  cover:{type:'browser',url:'두배적금 담당자 검토 화면 · 실서류 가림',img:'img/docai-01-overview.webp',full:'img/docai-01-overview.webp',alt:'AI 종합의견과 담당자 판단을 함께 보여 주는 담당자 검토 화면'},
  lede:'전북특별자치도와 협력해 두 청년지원사업의 신청·심사 시스템 구축을 주도했습니다. 서류를 읽고 심사 기준과 대조하는 OCR 엔진을 개발했습니다. 담당자는 판독이 불확실한 값을 원본과 나란히 놓고 확인할 수 있습니다.',
  meta:[['역할','서비스 기획·설계, OCR 엔진 개발, 두 사업의 시스템 통합 주도'],['기간','2026년 8월 ~ 12월'],['수상','전북특별자치도지사 표창 (「전북청년 함께 두배적금 사업」 신청 프로그램 개발) · 2026학년도 2학기 SW캡스톤디자인 경진대회 장려상'],['기술','React, TypeScript, Vite, FastAPI, Python, PP-OCRv5 ONNX, ONNX Runtime, PyMuPDF, PDF.js, SQLite, GitHub Actions'],['유형','팀 프로젝트 · 전북 청년정책 산학 · 기관 협력 캡스톤 · 팀 온잇(ON:IT)'],['진행 상태','시연 서버에서 확인을 마쳤으며 2027년 설치 예정입니다.'],['규모','두배적금 · 취업지원패키지 · 허브센터 사업 관리 프로토타입 / 백엔드 2개 · 프런트엔드 3개'],['검증 방식','실서류 수기 채점 결과와 시스템 판정 대조 · 합성 서류 자동 검사'],['시연 화면','시연 서버에서 촬영한 화면입니다. 개인정보는 가리고 실서류 검증 결과는 집계치로만 공개합니다.']],
- links:[['GitHub','https://github.com/zohijin-k/26-2-capstone']],
+ links:[['GitHub','https://github.com/ijinzoh/26-2-capstone']],
  summary:[
   ['판독과 채점','PDF에 보이는 내용과 추출한 텍스트가 다르면 제출은 허용하되, 담당자가 확인할 때까지 해당 값의 채점은 보류합니다.'],
   ['회차별 증빙 대조','같은 시험에 두 번 응시해도 각 회차의 영수증과 응시확인서를 해당 신청 금액과 함께 볼 수 있습니다.'],
@@ -31,11 +31,11 @@ P.docai = {cat:'team',color:'c-lav',kind:'OCR · Document AI · 업무 시스템
      ['실행','별도 프로세스에서 판독하고 동시 작업 수, 대기열 길이, 실행 시간을 제한합니다.']]},
     {h:'처리 흐름과 LLM의 경계',diag:'pipe'},
     {h:'초본에서 주소 이력을 읽지 못하면',p:['주소 이력을 읽지 못하면 담당자 검토로 넘기고, 이력이 빠진 사실을 확인했을 때만 미충족으로 판정합니다. 다른 항목에서 확인된 불일치는 그대로 남깁니다.'],diag:'states',
-     srcNote:{t:'근거 코드: 커밋 53157aa · rules/doc_check.py · test_address_history_certainty.py',link:'53157aa',url:'https://github.com/zohijin-k/26-2-capstone/commit/53157aa0653b3cec973139010e3ec903157214cd'}}],
+     srcNote:{t:'근거 코드: 커밋 53157aa · rules/doc_check.py · test_address_history_certainty.py',link:'53157aa',url:'https://github.com/ijinzoh/26-2-capstone/commit/53157aa0653b3cec973139010e3ec903157214cd'}}],
    folds:[
     {sum:'서류 종류를 추가하는 방법',p:['서류마다 필요한 값을 찾는 코드를 ‘추출기’로 분리했습니다. 새 서류는 공통 입출력 형식에 맞춰 추출기를 만들고 해당 서류 유형에 연결합니다.'],diag:'plug',
      note:'엔진 단독 검증에는 YAML 규칙팩과 신청자용 결과 변환 함수를 씁니다. 서비스는 같은 추출기를 사용하되 사업별 규칙과 심사 기준 버전에 따라 판정합니다.',
-     srcNote:{t:'근거 코드: 최초 엔진 커밋 0d23cb3',link:'0d23cb3',url:'https://github.com/zohijin-k/26-2-capstone/commit/0d23cb3c2247b671262b08f6a93dfe526fb63314'}},
+     srcNote:{t:'근거 코드: 최초 엔진 커밋 0d23cb3',link:'0d23cb3',url:'https://github.com/ijinzoh/26-2-capstone/commit/0d23cb3c2247b671262b08f6a93dfe526fb63314'}},
     {sum:'사용자별로 나눈 API 응답',
      defs:[['신청자에게','공개가 허용된 서류 상태, 확정된 문제와 수정 방법, 재제출 위치만 보냅니다. 다른 사람의 이름과 내부 배점, 판독 신뢰도는 응답에서 제외합니다.'],['담당자에게','추출값과 원문 위치, 신뢰도, 규칙별 근거와 검토 사유를 보여 주고 미확인 값을 구분합니다.']],
      figs:{layout:'one',items:[{src:'img/docai-02-original-review.webp',w:2844,h:1274,cap:'담당자 검토 사유 · 먼저 볼 사유와 종류 태그, 확인 전에는 소득 채점 보류 (실서류 · 개인정보 가림)'}]}}]},
@@ -88,7 +88,7 @@ P.docai = {cat:'team',color:'c-lav',kind:'OCR · Document AI · 업무 시스템
       {t:'테스트용 모의 판독 분리',prob:'파일 이름만으로 합성 시나리오의 예상 OCR 값을 고르면, 실제 업로드 내용과 무관한 판독값이 쓰일 수 있었습니다.',fix:'서버에서는 모의 판독을 끄고 테스트 코드에서 명시적으로 요청할 때만 허용합니다.'}]}},
     {h:'주요 사례 · 두배적금 심사에서 미확인 값이 쓰인 경로',diag:'deps',
      trouble:[{t:'미확인 값의 채점 반영 차단',prob:'신뢰도가 낮은 값이 자격·점수 산정과 가구원 연결, LLM 종합의견에 쓰였습니다.',cause:'다음 단계에 값을 넘길 때 출처와 확인 상태가 빠졌습니다.',fix:'공통 모듈에서 확인 상태를 판별해 값과 함께 전달했습니다. 예를 들어 소득은 납부확인서와 자격확인서를 모두 확인한 뒤 확정하고, 보류와 기준 초과를 구분합니다.',why:'과거 점수와 결정은 유지하고 조회할 때만 “원본 재확인 필요”를 표시합니다.',verify:'판독 신뢰도 경계값과 자격확인서만 불확실한 경우를 회귀 테스트로 확인했습니다. 과거 기록의 재확인 안내와 LLM 입력에서 미확인 값이 빠지는지도 검증했습니다.'}],
-     srcNote:{t:'근거 코드: 커밋 6ba557d · rules/ocr_trust.py · rules/facts.py · officer_summary.py · test_unverified_ocr_consumers.py',link:'6ba557d',url:'https://github.com/zohijin-k/26-2-capstone/commit/6ba557d7ae0b10a1e1e6f003786d1ff12b7d7113'}},
+     srcNote:{t:'근거 코드: 커밋 6ba557d · rules/ocr_trust.py · rules/facts.py · officer_summary.py · test_unverified_ocr_consumers.py',link:'6ba557d',url:'https://github.com/ijinzoh/26-2-capstone/commit/6ba557d7ae0b10a1e1e6f003786d1ff12b7d7113'}},
     {h:'DB · 파일 정합성',p:['서류 원본은 디스크에, 판독과 심사 기록은 SQLite에 저장합니다.'],
      trouble:[
       {t:'동시 저장 충돌 방지',prob:'오래된 탭에서 저장하면 다른 담당자의 최신 메모와 판정이 사라질 수 있었습니다.',cause:'트랜잭션만으로는 담당자가 본 뒤에 기록이 바뀌었는지 알 수 없습니다.',fixL:'설계 · 구현',fix:'권한을 확인한 뒤 화면과 DB의 버전이 같을 때만 저장하고 버전을 올립니다. SQLite 트리거로 버전 검사를 빠뜨린 쓰기도 막았습니다. 충돌하면 작성 중인 메모를 보존하고 최신 내용을 확인하도록 안내합니다.'}],

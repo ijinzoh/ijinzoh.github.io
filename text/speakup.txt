@@ -1,4 +1,4 @@
-조이진 포트폴리오 · https://zohijin-k.github.io/#speakup
+조이진 포트폴리오 · https://ijinzoh.github.io/#speakup
 
 Speech AI · Coaching · Team
 
@@ -16,7 +16,7 @@ Speech AI · Coaching · Team
 - **실행 환경** 기본 설정에서는 녹음 분석과 AI 코칭을 로컬에서 실행하며 유료 API 키가 필요하지 않습니다. 카메라 모드의 실시간 받아쓰기는 브라우저 음성 인식을 씁니다.
 - **검증 방식** 가상 이력서 · 합성 음성 · 가상 카메라와 마이크 · 브라우저 회귀 검사
 - **기술** Python, FastAPI, faster-whisper, FFmpeg, Ollama, Qwen3 4B, MediaPipe, Three.js, TypeScript, PostgreSQL, Swift
-- **링크** [GitHub](https://github.com/zohijin-k/SpeakUp) [경진대회 버전](https://github.com/zohijin-k/SpeakUp/tree/contest) [수상 후 변경 내용](https://github.com/zohijin-k/SpeakUp/compare/contest...main) [면접 검증 기록](https://github.com/zohijin-k/SpeakUp/blob/main/artifacts/interview/README.md) [소스 코드 · MIT](https://github.com/zohijin-k/SpeakUp/blob/main/LICENSE)
+- **링크** [GitHub](https://github.com/ijinzoh/SpeakUp) [경진대회 버전](https://github.com/ijinzoh/SpeakUp/tree/contest) [수상 후 변경 내용](https://github.com/ijinzoh/SpeakUp/compare/contest...main) [면접 검증 기록](https://github.com/ijinzoh/SpeakUp/blob/main/artifacts/interview/README.md) [소스 코드 · MIT](https://github.com/ijinzoh/SpeakUp/blob/main/LICENSE)
 
 ## 소개
 
@@ -45,7 +45,7 @@ Speech AI · Coaching · Team
 - **수상 후 · 서버** 계정별로 연습을 분리하고, 긴 녹화와 동시 요청을 처리하도록 고쳤습니다.
 - **수상 후 · 학습** 불확실한 영어 음성을 다시 분석하는 단계와 토익스피킹·오픽 연습 화면, Mac 앱을 만들었습니다.
 
-구현 기록 [이력서 기반 질문](https://github.com/zohijin-k/SpeakUp/commit/1c00a19) [면접·답변 비교](https://github.com/zohijin-k/SpeakUp/commit/8ae1e0d9e8162686cc0ed0671c2bd1e8a0e1f302) [이야기 내용 확인](https://github.com/zohijin-k/SpeakUp/pull/9) [음성 재인식](https://github.com/zohijin-k/SpeakUp/commit/98688c4c3b75639830a37b72033dc85cce9ec7ec) [로그인·세션 분리](https://github.com/zohijin-k/SpeakUp/commit/027e4be) [업로드·로그인 제한](https://github.com/zohijin-k/SpeakUp/pull/3) [서버 라우터 분리](https://github.com/zohijin-k/SpeakUp/pull/4) [Mac 앱](https://github.com/zohijin-k/SpeakUp/tree/main/macos) [대회 웹 연동](https://github.com/zohijin-k/SpeakUp/commit/52dbe199b423b504e59f6d06230d8fbe9c06a429)
+구현 기록 [이력서 기반 질문](https://github.com/ijinzoh/SpeakUp/commit/1c00a19) [면접·답변 비교](https://github.com/ijinzoh/SpeakUp/commit/8ae1e0d9e8162686cc0ed0671c2bd1e8a0e1f302) [이야기 내용 확인](https://github.com/ijinzoh/SpeakUp/pull/9) [음성 재인식](https://github.com/ijinzoh/SpeakUp/commit/98688c4c3b75639830a37b72033dc85cce9ec7ec) [로그인·세션 분리](https://github.com/ijinzoh/SpeakUp/commit/027e4be) [업로드·로그인 제한](https://github.com/ijinzoh/SpeakUp/pull/3) [서버 라우터 분리](https://github.com/ijinzoh/SpeakUp/pull/4) [Mac 앱](https://github.com/ijinzoh/SpeakUp/tree/main/macos) [대회 웹 연동](https://github.com/ijinzoh/SpeakUp/commit/52dbe199b423b504e59f6d06230d8fbe9c06a429)
 
 ## 이력서에 없는 내용을 묻지 않게 하는 방법
 
@@ -103,7 +103,7 @@ contest 브랜치와 main 브랜치의 코드 비교
 | 진행 중인 연습 | 시도별로 분리 | 대회 때는 서버 전체에서 하나만 저장 |
 | 비밀번호 저장 | scrypt | 대회 때는 솔트를 넣은 SHA-256 |
 
-구현 기록 [로그인·세션 분리](https://github.com/zohijin-k/SpeakUp/commit/027e4be) [중복 저장 방지](https://github.com/zohijin-k/SpeakUp/commit/83821f2) [동시 저장 검사](https://github.com/zohijin-k/SpeakUp/blob/main/artifacts/interview/tests/session_retry.py) [DB 장애 검사](https://github.com/zohijin-k/SpeakUp/blob/main/artifacts/interview/tests/identity.py)
+구현 기록 [로그인·세션 분리](https://github.com/ijinzoh/SpeakUp/commit/027e4be) [중복 저장 방지](https://github.com/ijinzoh/SpeakUp/commit/83821f2) [동시 저장 검사](https://github.com/ijinzoh/SpeakUp/blob/main/artifacts/interview/tests/session_retry.py) [DB 장애 검사](https://github.com/ijinzoh/SpeakUp/blob/main/artifacts/interview/tests/identity.py)
 
 ## 긴 녹화와 동시 요청을 한 대에서 처리하는 방법
 
@@ -124,9 +124,9 @@ contest 브랜치와 main 브랜치의 코드 비교
 | 5GB로 표시한 요청 | 413 응답 | 변경 전 제한 없음 · 지금은 본문을 읽기 전에 거절 |
 | 틀린 비밀번호로 12회 로그인 | 10회 뒤 429 | 변경 전 401 응답 12회 · 지금은 대기 시간도 안내 |
 
-구현 기록 [모델 요청 제한](https://github.com/zohijin-k/SpeakUp/commit/98688c4) [나간 사용자의 요청 취소](https://github.com/zohijin-k/SpeakUp/pull/10) [모델 준비 확인](https://github.com/zohijin-k/SpeakUp/commit/c189dd6) [라우터 분리](https://github.com/zohijin-k/SpeakUp/pull/4)
+구현 기록 [모델 요청 제한](https://github.com/ijinzoh/SpeakUp/commit/98688c4) [나간 사용자의 요청 취소](https://github.com/ijinzoh/SpeakUp/pull/10) [모델 준비 확인](https://github.com/ijinzoh/SpeakUp/commit/c189dd6) [라우터 분리](https://github.com/ijinzoh/SpeakUp/pull/4)
 
-업로드와 로그인 제한을 추가한 [변경 내용과 검사 결과](https://github.com/zohijin-k/SpeakUp/pull/3)
+업로드와 로그인 제한을 추가한 [변경 내용과 검사 결과](https://github.com/ijinzoh/SpeakUp/pull/3)
 
 ## 실시간 코칭과 리포트를 나눈 이유
 
@@ -203,7 +203,7 @@ contest 브랜치와 main 브랜치의 코드 비교
 - **해결** 원본의 소리 트랙을 끄고, 따로 해독한 소리를 영상 시각에 맞춰 한 번만 재생합니다.
 - **검증** Mac 창 테스트에서 음량, 음소거, 일시정지와 시차를 검사했고 시차는 최대 36ms였습니다. 실제 녹음에서도 울림이 사라졌습니다.
 
-영어 교정, 면접 화면과 이야기 내용 검사는 [GitHub Actions](https://github.com/zohijin-k/SpeakUp/actions/runs/51294852408)에서 통과했습니다. Mac 창 테스트와 세션 중복 저장 검사는 로컬에서 실행했습니다.
+영어 교정, 면접 화면과 이야기 내용 검사는 [GitHub Actions](https://github.com/ijinzoh/SpeakUp/actions/runs/51294852408)에서 통과했습니다. Mac 창 테스트와 세션 중복 저장 검사는 로컬에서 실행했습니다.
 
 ## 음성 분석과 녹화 검증
 
@@ -235,7 +235,7 @@ contest 브랜치와 main 브랜치의 코드 비교
 - **27.58 ms** WebM 최대 음성·영상 시차
 - **24.58 ms** MP4 최대 음성·영상 시차
 
-기존 합성 답변의 문항별 [검증 결과](https://github.com/zohijin-k/SpeakUp/blob/49e230ebb1623924889a34781fe3aac07ef13847/artifacts/phase5.1/evidence/20261221.tsv)를 다시 집계했습니다.
+기존 합성 답변의 문항별 [검증 결과](https://github.com/ijinzoh/SpeakUp/blob/49e230ebb1623924889a34781fe3aac07ef13847/artifacts/phase5.1/evidence/20261221.tsv)를 다시 집계했습니다.
 
 ## 검증 범위와 후속 과제
 

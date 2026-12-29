@@ -1,4 +1,4 @@
-조이진 포트폴리오 · https://zohijin-k.github.io/#syne
+조이진 포트폴리오 · https://ijinzoh.github.io/#syne
 
 Automotive · Audio · Personal
 
@@ -14,7 +14,7 @@ See Your Sound
 - **핵심 성과 및 검증** 에뮬레이터 데모 주행 · 단위 테스트 · 오프라인 렌더 테스트 · 20회 연속 주행 안정성 측정
 - **데이터** Pleos Connect SDK 차량 신호
 - **기술** Kotlin, Jetpack Compose, Coroutines/Flow, Pleos Connect SDK, CarPropertyManager, AudioTrack, MediaCodec, Room
-- **링크** [YouTube 데모](https://youtu.be/pSx3Z_whBS0) [GitHub](https://github.com/zohijin-k/SYNE)
+- **링크** [YouTube 데모](https://youtu.be/pSx3Z_whBS0) [GitHub](https://github.com/ijinzoh/SYNE)
 
 ## 소개
 
@@ -124,7 +124,7 @@ Vehicle Signals → DriveState → SongPlanner
 - **CPU** 오디오 스레드는 코어 1개 기준 평균 1.9%, 최대 3.5%였습니다.
 - **메모리** 주행 후 메모리(PSS)가 68 MB에서 6회째 102 MB까지 오른 뒤 20회까지 102~104 MB로 수평을 유지했습니다. 오르던 것은 커버 캐시였고, 캐시 상한(24 MB)에 닿은 뒤 멈췄습니다.
 
-재생 대기열과 오프라인 렌더 테스트는 [SYNE 변경 기록](https://github.com/zohijin-k/SYNE/pull/2)에서 확인할 수 있습니다.
+재생 대기열과 오프라인 렌더 테스트는 [SYNE 변경 기록](https://github.com/ijinzoh/SYNE/pull/2)에서 확인할 수 있습니다.
 
 ## 한계 및 후속 과제
 

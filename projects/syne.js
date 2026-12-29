@@ -5,7 +5,7 @@ P.syne = {cat:'personal',color:'c-sage',kind:'Automotive · Audio',year:'2026',s
  cover:{type:'screen',top:true,img:'img/syne-home.webp',alt:'SYNE 홈 화면'},
  lede:'핸들을 돌리면 멜로디가 바뀌고, 정차하면 드럼과 베이스가 멈춥니다. 차량 신호로 주행 중에 음악을 합성하는 Android 앱을 만들었습니다. 같은 길을 다시 달리면 새 곡이 같은 코스의 앨범에 쌓입니다.',
  meta:[['역할','1인 기획 · 디자인 · 개발'],['유형','개인 프로젝트 · 차량용 앱 · Pleos Connect (Android Automotive OS)'],['운영·배포 상태','Pleos Connect 에뮬레이터에서 실행 확인 · 실차 검증 전'],['핵심 성과 및 검증','에뮬레이터 데모 주행 · 단위 테스트 · 오프라인 렌더 테스트 · 20회 연속 주행 안정성 측정'],['데이터','Pleos Connect SDK 차량 신호'],['기술','Kotlin, Jetpack Compose, Coroutines/Flow, Pleos Connect SDK, CarPropertyManager, AudioTrack, MediaCodec, Room']],
- links:[['YouTube 데모','https://youtu.be/pSx3Z_whBS0'],['GitHub','https://github.com/zohijin-k/SYNE']],
+ links:[['YouTube 데모','https://youtu.be/pSx3Z_whBS0'],['GitHub','https://github.com/ijinzoh/SYNE']],
  summary:[
   ['실시간 작곡','오디오 1,024프레임마다 차량 신호를 읽습니다. 출발하면 드럼과 베이스가 들어오고, 속도에 따라 멜로디 음색이 바뀝니다. 조향각은 음높이와 소리가 들리는 방향을 정합니다.'],
   ['주행 중 화면과 소리','제한속도를 넘어도 악기가 더해지지 않게 했습니다. 주행 화면에서 속도 같은 수치와 버튼을 빼고 사각지대 카메라가 뜨는 자리를 비웠습니다.'],
@@ -28,7 +28,7 @@ P.syne = {cat:'personal',color:'c-sage',kind:'Automotive · Audio',year:'2026',s
    {t:'SDK 신호 해석',prob:'차량 SDK 값이 문서만으로는 해석이 어려웠습니다.',cause:'조향 부호, 남은 시간 0의 의미, 시간 · 거리 단위가 문서에 분명하지 않았습니다.',fix:'에뮬레이터 실측으로 확인해 맞췄습니다. 조향 부호가 가상 콘솔과 SDK에서 반대라 반전하고, 남은 시간 0은 경로 없음으로 처리하고, 시간 단위는 초 · 거리 단위는 미터임을 확인했습니다.'}
   ]},
   {l:'Testing',h:'출력 중단과 급제동을 따로 검사한 이유',p:['오디오 장치가 응답하지 않는 상황과 곡이 의도적으로 조용해지는 구간을 나눠 검사했습니다.','48kHz로 합성한 Lo-fi 음원에서 제동 전 RMS는 −19.7dB, 가장 조용한 250ms는 −66.4dB, 재진입 뒤에는 −16.4dB였습니다.','제동 입력을 기준으로 50ms마다 250ms 구간을 검사했습니다. Lo-fi와 힙합 모두 처음 −60dB 이하가 된 구간은 입력 1.20초 뒤에 시작했습니다. 이 시간은 오프라인 음원에서 측정했습니다.'],
-   srcNote:{t:'재생 대기열과 오프라인 렌더 테스트는 SYNE 변경 기록에서 확인할 수 있습니다.',link:'SYNE 변경 기록',url:'https://github.com/zohijin-k/SYNE/pull/2'},
+   srcNote:{t:'재생 대기열과 오프라인 렌더 테스트는 SYNE 변경 기록에서 확인할 수 있습니다.',link:'SYNE 변경 기록',url:'https://github.com/ijinzoh/SYNE/pull/2'},
    defsH:'안정성 측정 (2026-11-03 · 에뮬레이터 · 제출용 빌드)',defs:[['연속 주행','앱을 다시 시작하지 않고 데모 주행 20회(61분)를 돌려 20회 모두 저장까지 끝났고, 크래시 · ANR · 프로세스 재시작은 0회였습니다.'],['CPU','오디오 스레드는 코어 1개 기준 평균 1.9%, 최대 3.5%였습니다.'],['메모리','주행 후 메모리(PSS)가 68 MB에서 6회째 102 MB까지 오른 뒤 20회까지 102~104 MB로 수평을 유지했습니다. 오르던 것은 커버 캐시였고, 캐시 상한(24 MB)에 닿은 뒤 멈췄습니다.']]},
   {l:'Limits',h:'한계 및 후속 과제',list:['실제 차량이 아닌 Pleos Connect 에뮬레이터에서만 확인했습니다.','AI 이미지 생성 서버와 휴대폰 실시간 동기화는 아직 연결하지 않았습니다. 커버는 기기 안에서 그리고, 휴대폰에는 번들 파일로 옮깁니다.','후속 과제로 멜로디 기록을 바탕으로 한 장르별 완성곡, 장르 추가, 내비 회전 안내 기반 곡 전환을 정해 두었습니다.']}
  ]};

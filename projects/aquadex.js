@@ -4,7 +4,7 @@ P.aquadex = {cat:'personal',color:'c-mint',kind:'Web App',year:'2026',scope:'Per
  cover:{whole:{url:'aquadex · 실제 운영 담수 수조',img:'img/aquadex-live-freshwater.webp',alt:'실제 운영 중인 Aquadex 담수 수조에서 수초와 바위 사이를 움직이는 게, 가재와 새우',keepHero:true},type:'browser',top:true,url:'aquadex · 실제 운영 수조',img:'img/aquadex-live-freshwater.webp',hero:'img/aquadex-live3.webp',full:'img/aquadex-live3.webp',alt:'실제 운영 중인 담수 3D 수조를 둘러보고 동남참게를 확대해 표본 사진을 연 뒤 먹이를 주는 화면 (읽기 전용 공유, 2026-12-16 촬영)'},
  lede:'수생생물 연구자가 직접 채집한 표본과 종을 구분한 근거를 함께 공유할 수 있도록 3D 수조와 도감을 만들었습니다. 수조에서 개체를 고르면 실제 표본 사진과 연구자의 관찰 기록이 열립니다.',
  meta:[['역할','1인 기획 · 디자인 · 개발'],['운영','연구자가 직접 채집한 표본으로 운영 중'],['이용 방식','편집은 허용된 계정 · 관람은 읽기 전용 공유 링크'],['기술','HTML, CSS, JavaScript, three.js (WebGL 2), Web Worker, ONNX Runtime Web, Canvas API, Node.js 24, Supabase Auth, PostgreSQL, Supabase Storage, Vercel']],
- links:[['Aquadex','https://aquadex-three.vercel.app/?tank=freshwater#view=5b5a5a5935b192835495d29a45f1cb06'],['Aquadex (sample)','https://aquadex-three.vercel.app/?preview=aquarium'],['GitHub','https://github.com/zohijin-k/Aquadex']],
+ links:[['Aquadex','https://aquadex-three.vercel.app/?tank=freshwater#view=5b5a5a5935b192835495d29a45f1cb06'],['Aquadex (sample)','https://aquadex-three.vercel.app/?preview=aquarium'],['GitHub','https://github.com/ijinzoh/Aquadex']],
  summary:[
   ['표본 카드와 도감','연구자는 종을 구분한 특징을 글과 확대 사진으로 남깁니다. 국명이나 학명으로 검색해 표본을 본 뒤 돌아오면 검색어와 이전 위치가 유지됩니다.'],
   ['사진 한 장으로 만든 수조','사진 속 윤곽에서 몸의 두께와 자세를 추정해 헤엄치거나 걷는 모습을 그립니다. 종을 확인할 때는 실제 표본 사진을 볼 수 있습니다.'],
@@ -19,7 +19,7 @@ P.aquadex = {cat:'personal',color:'c-mint',kind:'Web App',year:'2026',scope:'Per
    defs:[['사진에서 표본 분리','Web Worker에서 ONNX 모델을 실행해 배경을 지웁니다. 편집자가 등록을 누르기 전까지 사진은 기기에 남습니다. 첫 실행 때는 모델과 실행 파일 약 43 MB를 내려받습니다.'],['윤곽에서 두께와 자세 추정','윤곽선에서 안쪽으로 얼마나 떨어져 있는지 계산해 몸통은 두껍게, 다리 끝은 가늘게 만듭니다. 위에서 찍은 새우는 수평으로 눕히고, 옆에서 찍은 새우는 세워서 움직입니다.'],['기기에 맞춘 렌더링','프레임 간격이 길어지면 해상도를 단계적으로 낮춘 뒤 그림자를 끄고, 여유가 생기면 한 단계씩 복원합니다. WebGL 2를 사용할 수 없으면 같은 표본을 도트 수조에 표시합니다.']]},
   {l:'Storage',h:'표본 정보와 사진을 함께 저장하는 방법',p:['이름과 채집 정보는 PostgreSQL에, 사진은 비공개 저장소에 보관합니다. 사진 업로드가 끝난 뒤에도 표본 정보가 저장되기 전에 연결이 끊길 수 있어, 어느 단계까지 완료됐는지에 따라 복구 절차를 나눴습니다.'],
    tables:[{t:'응답을 받지 못한 뒤의 처리',head:['끊긴 시점','확인할 정보','복구 방법'],rows:[['사진 업로드 직후','파일 키','요청을 처리하는 동안 올린 파일의 키를 기억합니다. 저장에 실패하면 DB가 참조하는 파일은 남기고 나머지만 정리합니다.'],['표본 등록 직후','표본 ID와 내용','같은 사진과 정보로 재시도하면 기존 표본을 엽니다. 내용이 달라지면 변경을 반영할지 묻습니다.'],['변경을 확인한 뒤','표본 버전','다른 곳에서 먼저 수정한 경우 저장을 멈춰 먼저 반영된 내용을 보호합니다.']]}],
-   srcNote:{t:'등록·수정 충돌과 사진 정리 과정을 검증한 회귀 테스트',link:'회귀 테스트',url:'https://github.com/zohijin-k/Aquadex/blob/c5c9eac7c43c1ab877bd29bd7cb289ceddd71b5a/test/consistency.test.js'}},
+   srcNote:{t:'등록·수정 충돌과 사진 정리 과정을 검증한 회귀 테스트',link:'회귀 테스트',url:'https://github.com/ijinzoh/Aquadex/blob/c5c9eac7c43c1ab877bd29bd7cb289ceddd71b5a/test/consistency.test.js'}},
   {l:'Sharing',h:'공유 수조를 다시 열 때',p:['공유 링크를 열 때마다 서버에서 유효성을 확인합니다. 수조의 버전이 같으면 수조 이미지를 다시 받지 않습니다. 보는 중에 연결이 끊기면 마지막 모습을 그대로 두고, 서버가 공유 종료를 확인하면 브라우저에 저장한 사본을 지웁니다.']},
   {l:'Shots',h:'주요 화면',subs:[
    {h:'사진 변환',p:['편집자가 표본 사진을 올리면 배경을 지우고 수조에 넣을 모습을 고릅니다. 같은 무늬발게 사진을 세 가지로 변환한 화면입니다.'],tourClass:'photo-tour',tour:[
@@ -33,7 +33,7 @@ P.aquadex = {cat:'personal',color:'c-mint',kind:'Web App',year:'2026',scope:'Per
      {label:'개체 관찰',src:'img/aquadex-v3-close.jpg',title:'개체를 누르면 확대되고 국명과 학명이 나타납니다.'},
      {label:'표본 사진',src:'img/aquadex-v3-popup.webp',title:'이름표를 누르면 표본 사진이 열립니다.',cap:'풀게 사진: 국립해양생물자원관 MABIK CR00247539 (공공누리 제1유형)'},
      {label:'표본 도감',src:'img/aquadex-v3-catalog.webp',title:'서식 환경별로 표본을 보고 국명이나 학명으로 찾습니다.'}]}
-   ],srcNote:{t:'맨 위 대표 화면은 실제 운영 수조입니다. 이 칸은 공개 예시 표본으로 찍은 기능 시연 화면이며, 표본 이미지는 국립해양생물자원관(MBRIS, 공공누리 제1유형), Wikimedia Commons(CC BY-SA 2.5, CC0), MNHN(CC BY 4.0), Wu 외 2019(CC BY)의 공개 사진을 변환한 것입니다. 자세한 출처는 저장소 README를 참고하세요.',link:'저장소 README',url:'https://github.com/zohijin-k/Aquadex#%EC%98%88%EC%8B%9C-%ED%91%9C%EB%B3%B8-%EC%9D%B4%EB%AF%B8%EC%A7%80'}},
+   ],srcNote:{t:'맨 위 대표 화면은 실제 운영 수조입니다. 이 칸은 공개 예시 표본으로 찍은 기능 시연 화면이며, 표본 이미지는 국립해양생물자원관(MBRIS, 공공누리 제1유형), Wikimedia Commons(CC BY-SA 2.5, CC0), MNHN(CC BY 4.0), Wu 외 2019(CC BY)의 공개 사진을 변환한 것입니다. 자세한 출처는 저장소 README를 참고하세요.',link:'저장소 README',url:'https://github.com/ijinzoh/Aquadex#%EC%98%88%EC%8B%9C-%ED%91%9C%EB%B3%B8-%EC%9D%B4%EB%AF%B8%EC%A7%80'}},
   {l:'Troubleshooting',h:'트러블슈팅',trouble:[
    {t:'종잇장처럼 납작하던 3D 새우',prob:'위에서 찍은 새우 사진이 3D 수조에서 종잇장처럼 납작하게 보였습니다.',cause:'위에서 찍은 사진을 액자처럼 세워서 띄웠고, 몸통 단면도 납작했습니다.',fix:'몸이 곧고 다리가 양쪽에 있고 길면 위에서 찍은 사진으로 보고, 머리를 앞으로 돌려 등이 위로 오게 눕혔습니다. 두께는 원의 단면 공식으로 둥글게 만들고, 같은 방식을 가재 몸통(원통)과 게 등딱지(낮은 돔)에도 적용했습니다.',verify:'위에서 찍은 새우와 옆에서 찍은 새우를 구분하고 머리 방향을 찾는지 테스트로 확인합니다.'},
     {t:'늦게 열리던 3D 수조',prob:'휴대폰처럼 느린 조건에서 수조가 열리기까지 약 10초가 걸렸습니다.',cause:'시간을 재 보니, 표본마다 여러 번 하는 윤곽 거리 계산이 가장 오래 걸렸습니다.',fix:'계산 방식을 새로 짜고, 표본 데이터를 기다리는 동안 3D 파일과 배경을 미리 준비하게 했습니다.',verify:'표본 12마리를 변경 전후 코드로 다섯 번씩 열어 보니 중앙값이 10.3초에서 4.3초로 줄었고, 게와 새우의 모양 데이터는 같았습니다. (로컬, 데스크톱 Chromium, CPU 4배 느리게, 데이터 응답 1.4초) 운영 사이트에서는 네트워크를 포함해 약 6초가 걸립니다.'},
@@ -44,7 +44,7 @@ P.aquadex = {cat:'personal',color:'c-mint',kind:'Web App',year:'2026',scope:'Per
   {l:'Validation',h:'저장 복구와 처리 시간 검증',p:['사진 저장소에 파일을 쓴 직후 응답을 끊었습니다. 수정 전에는 재등록 후 파일 네 개 중 한 개가 표본과 연결되지 않았습니다. 수정 후에는 표본 한 건에 필요한 세 파일만 남았습니다.'],
    stats:[['1 → 0개','참조되지 않는 파일'],['9.0 → 3.2초','브라우저 배경 제거']],
    defs:[['저장 복구','로컬 PostgreSQL 테스트 환경인 PGlite와 모의 저장소에서 확인했습니다. 파일 삭제가 계속 실패하면 키를 기록하고, 하루가 지난 미참조 파일은 별도 조회로 점검합니다.'],['배경 제거','Apple M2의 Chromium에서 같은 사진을 8번 처리한 중앙값입니다. 모델 다운로드는 제외했습니다. 교차 출처 격리를 적용해 최대 네 스레드를 사용했습니다.'],['운영 확인','공유 수조와 도감 복귀를 Chromium과 WebKit에서 확인했습니다. 3D 수조는 2026년 12월 16일 iPhone에서도 열어 보았습니다.']],
-   srcNote:{t:'저장 복구·3D 수조·브라우저 검증 기록은 GitHub Actions에서 확인할 수 있습니다.',link:'GitHub Actions',url:'https://github.com/zohijin-k/Aquadex/actions/runs/50767966864'}},
+   srcNote:{t:'저장 복구·3D 수조·브라우저 검증 기록은 GitHub Actions에서 확인할 수 있습니다.',link:'GitHub Actions',url:'https://github.com/ijinzoh/Aquadex/actions/runs/50767966864'}},
   {l:'Limits',h:'운영 범위와 한계',list:['3D 개체의 두께 · 뒷면 · 자세는 사진으로 추정한 값이므로 형태 연구의 근거로 쓸 수 없습니다.','휴대폰에서 배경 제거 시간과 3D 프레임 속도는 측정하지 않았습니다.','배경 제거를 처음 쓸 때 약 43 MB를 내려받는 동안 진행률을 보여 주지 않습니다.','편집자 한 명이 사용하는 규모로 운영하며, 동시 접속이 많은 상황은 시험하지 않았습니다.']},
   {l:'Retrospective',h:'회고',p:['연결 실패를 처리하면서 데이터가 없는 경우와 확인하지 못한 경우를 구분해야 한다는 점을 배웠습니다. 처음에는 서버가 답하지 않으면 예시 표본을 보여 줬는데, 편집자에게는 기록이 없어진 것처럼 보일 수 있었습니다. 지금은 연결 실패를 알리고 다시 시도하게 합니다.']}
  ]};
